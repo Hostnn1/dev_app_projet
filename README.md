@@ -158,4 +158,4 @@ Pour reprendre après arrêt, relancer la commande `up` du mode choisi. `docker 
 
 L’application est destinée à une démonstration locale. Les récits sont en anglais, les catégories minoritaires sont moins bien reconnues et les réponses peuvent être incomplètes. Avant usage réel, il faudrait une évaluation externe, une supervision de la dérive, une étude multilingue et une revue humaine de l’assistant. Les conditions de Noria Démo sont fictives.
 
-Projet réalisé par **Walid Faddol et Imane Bellghzal** à l’EMSI Casablanca. [Base du CFPB](https://www.consumerfinance.gov/complaint/data-use/) · [Scikit-learn](https://scikit-learn.org/stable/) · [RAG, Lewis et al.](https://arxiv.org/abs/2005.11401) · [Éléments tiers et limites de diffusion](distribution/README.md). Aucune licence globale de redistribution n’est accordée par cette livraison.
+Projet réalisé par **Walid Faddol et Imane Bellghzal** à l’EMSI Casablanca. [Base du CFPB](https://www.consumerfinance.gov/complaint/data-use/) · [Scikit-learn](https://scikit-learn.org/stable/) · [RAG, Lewis et al.](https://arxiv.org/abs/2005.11401) · [Éléments tiers et limites de diffusion](distribution/README.md). 
