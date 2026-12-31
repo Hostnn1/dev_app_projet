@@ -1,0 +1,29 @@
+{
+  "question": "Quel est le délai de remboursement après acceptation ?",
+  "section": "V3",
+  "calls": [
+    {
+      "resident_before": [],
+      "http_ms": 2074.317666993011,
+      "mode": "rag",
+      "method": "semantic",
+      "search_ms": 561.774041998433,
+      "generation_ms": 1509.2792920040665,
+      "processing_ms": 2071.082,
+      "answer": "Le délai de remboursement après l'acceptation par écrit est de 7 jours ouvrés. Une fois votre réclamation approuvée, Noria Démo vous remboursera dans un délai de 7 jours ouvrés à partir de la date d'acceptation."
+    },
+    {
+      "resident_before": [
+        "bge-m3:latest",
+        "qwen2.5:3b"
+      ],
+      "http_ms": 787.6196249999339,
+      "mode": "rag",
+      "method": "semantic",
+      "search_ms": 33.17466600856278,
+      "generation_ms": 752.1862499997951,
+      "processing_ms": 785.388,
+      "answer": "Le délai de remboursement après l'acceptation par écrit est de 7 jours ouvrés. Une fois votre réclamation approuvée, Noria Démo vous remboursera dans un délai de 7 jours ouvrés à partir de la date d'acceptation."
+    }
+  ]
+}

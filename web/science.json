@@ -1,0 +1,263 @@
+{
+  "comparison": [
+    {
+      "name": "Dummy",
+      "base": {
+        "accuracy": 0.2897777777777778,
+        "f1_macro": 0.05616815988973122
+      }
+    },
+    {
+      "name": "MultinomialNB",
+      "base": {
+        "accuracy": 0.8018333333333333,
+        "f1_macro": 0.7670603112069393
+      }
+    },
+    {
+      "name": "ComplementNB",
+      "base": {
+        "accuracy": 0.7992222222222222,
+        "f1_macro": 0.7578920272029976
+      }
+    },
+    {
+      "name": "SGD",
+      "base": {
+        "accuracy": 0.8437777777777777,
+        "f1_macro": 0.8145284321108598
+      },
+      "tuned": {
+        "accuracy": 0.8480555555555556,
+        "f1_macro": 0.8200185874545096
+      },
+      "param": "alpha",
+      "value": 5e-06,
+      "features": 90000
+    },
+    {
+      "name": "LinearSVC",
+      "base": {
+        "accuracy": 0.8386111111111111,
+        "f1_macro": 0.8143102236841931
+      },
+      "tuned": {
+        "accuracy": 0.8425,
+        "f1_macro": 0.8168070858817615
+      },
+      "param": "C",
+      "value": 1.0,
+      "features": 45000
+    },
+    {
+      "name": "LogisticRegression",
+      "base": {
+        "accuracy": 0.8432777777777778,
+        "f1_macro": 0.8168104500356232
+      },
+      "tuned": {
+        "accuracy": 0.8486666666666667,
+        "f1_macro": 0.8211312975095705
+      },
+      "param": "C",
+      "value": 2.0,
+      "features": 90000
+    }
+  ],
+  "classes": [
+    {
+      "label": "Autres prêts",
+      "precision": 0.7739331026528259,
+      "recall": 0.6312323612417686,
+      "f1-score": 0.6953367875647668,
+      "support": 1063.0
+    },
+    {
+      "label": "Carte bancaire",
+      "precision": 0.8073438245112065,
+      "recall": 0.8210475266731329,
+      "f1-score": 0.81413801394566,
+      "support": 2062.0
+    },
+    {
+      "label": "Compte bancaire",
+      "precision": 0.8142957252978276,
+      "recall": 0.8371757925072046,
+      "f1-score": 0.8255772646536412,
+      "support": 1388.0
+    },
+    {
+      "label": "Dossier de crédit",
+      "precision": 0.8487490523123579,
+      "recall": 0.8586768935762225,
+      "f1-score": 0.8536841101896864,
+      "support": 5215.0
+    },
+    {
+      "label": "Prêt immobilier",
+      "precision": 0.9117971334068358,
+      "recall": 0.9348153730218538,
+      "f1-score": 0.9231627906976744,
+      "support": 2654.0
+    },
+    {
+      "label": "Prêt étudiant",
+      "precision": 0.906930693069307,
+      "recall": 0.8403669724770643,
+      "f1-score": 0.8723809523809524,
+      "support": 1090.0
+    },
+    {
+      "label": "Recouvrement",
+      "precision": 0.8244239631336405,
+      "recall": 0.8561856903565447,
+      "f1-score": 0.8400046953867825,
+      "support": 4179.0
+    },
+    {
+      "label": "Transfert et monnaie virtuelle",
+      "precision": 0.8625954198473282,
+      "recall": 0.6475644699140402,
+      "f1-score": 0.7397708674304418,
+      "support": 349.0
+    }
+  ],
+  "matrix": [
+    [
+      671,
+      36,
+      28,
+      141,
+      34,
+      10,
+      143,
+      0
+    ],
+    [
+      13,
+      1693,
+      96,
+      142,
+      11,
+      0,
+      98,
+      9
+    ],
+    [
+      7,
+      93,
+      1162,
+      39,
+      32,
+      0,
+      30,
+      25
+    ],
+    [
+      69,
+      148,
+      27,
+      4478,
+      87,
+      46,
+      360,
+      0
+    ],
+    [
+      14,
+      5,
+      23,
+      82,
+      2481,
+      2,
+      47,
+      0
+    ],
+    [
+      18,
+      12,
+      3,
+      53,
+      13,
+      916,
+      75,
+      0
+    ],
+    [
+      73,
+      87,
+      15,
+      330,
+      61,
+      33,
+      3578,
+      2
+    ],
+    [
+      2,
+      23,
+      73,
+      11,
+      2,
+      3,
+      9,
+      226
+    ]
+  ],
+  "historical": [
+    {
+      "name": "SGD historique",
+      "accuracy": 0.8402777777777778,
+      "f1_macro": 0.8167948020410849
+    },
+    {
+      "name": "Logistique optimisée",
+      "accuracy": 0.8447222222222223,
+      "f1_macro": 0.8205069352812007
+    }
+  ],
+  "thresholds": [
+    {
+      "threshold": 0.5,
+      "coverage": 0.8947777777777778,
+      "accuracy": 0.8867502793989818,
+      "review": 1894,
+      "errors": 1824
+    },
+    {
+      "threshold": 0.6,
+      "coverage": 0.8147777777777778,
+      "accuracy": 0.9111550525023865,
+      "review": 3334,
+      "errors": 1303
+    },
+    {
+      "threshold": 0.7,
+      "coverage": 0.7321666666666666,
+      "accuracy": 0.9295090674558009,
+      "review": 4821,
+      "errors": 929
+    },
+    {
+      "threshold": 0.75,
+      "coverage": 0.6836666666666666,
+      "accuracy": 0.9403542987160735,
+      "review": 5694,
+      "errors": 734
+    },
+    {
+      "threshold": 0.8,
+      "coverage": 0.6260555555555556,
+      "accuracy": 0.9501286715768924,
+      "review": 6731,
+      "errors": 562
+    },
+    {
+      "threshold": 0.9,
+      "coverage": 0.4658888888888889,
+      "accuracy": 0.9693536847126163,
+      "review": 9614,
+      "errors": 257
+    }
+  ]
+}

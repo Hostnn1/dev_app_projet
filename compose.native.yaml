@@ -1,0 +1,22 @@
+# Mode A uniquement. Le relais n'écoute que sur la boucle de l'application.
+networks:
+  hostlink: {}
+services:
+  app:
+    networks: [hostlink]
+  bridge:
+    image: ${RECLAML_IMAGE:-reclaml-local:1.0.0}
+    command: ["python","/relay.py"]
+    user: "10001:10001"
+    volumes: ["./deploy/relay.py:/relay.py:ro"]
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    network_mode: service:app
+    init: true
+    healthcheck:
+      test: ["CMD","python","-c","import urllib.request; urllib.request.urlopen('http://127.0.0.1:11434/api/tags',timeout=2)"]
+      interval: 15s
+      start_interval: 2s
+      start_period: 10s
+      retries: 3

@@ -1,0 +1,9 @@
+*.pdf binary
+* text=auto eol=lf
+*.joblib binary
+*.woff2 binary
+*.jpg binary
+*.png binary
+*.sh text eol=lf
+*.csv -text
+*.ipynb -text

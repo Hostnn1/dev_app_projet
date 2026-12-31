@@ -1,0 +1,20 @@
+{
+  "candidate": "LogisticRegression-CV",
+  "validation_gain": 0.006602865398710689,
+  "minority_gain": 0.008214509628067246,
+  "ci95": [
+    0.0021881310937420656,
+    0.011260372662972867
+  ],
+  "bootstrap_draws": 2000,
+  "recommend_change": true,
+  "decision": "candidate",
+  "rule": {
+    "min_gain": 0.002,
+    "min_ci_exclusive": 0,
+    "min_minority_gain": -0.005
+  },
+  "frozen_at": "2026-12-29T23:40:55.099520+00:00",
+  "sha256": "32df0cd2539f0efe79e0c4df3bdecf1b233dd85c9d21e75869cb4ffb010f82bf",
+  "validated_sha256": "cf99664d6b4593c2e693e875acdc9f23998f58d5227b13e890e2e066d04d3858"
+}

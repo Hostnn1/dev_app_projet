@@ -1,0 +1,70 @@
+{
+  "at": "2026-12-30T14:26:49.477413+00:00",
+  "tree": "90743b5a84521bea28231a954df3536af40ab9d2",
+  "remote_bytes": 231322308,
+  "files": 26,
+  "bytes": 238009209,
+  "matched": 26,
+  "status": {},
+  "tracking": {
+    "historical_runs": {
+      "ReclaML_01_Baseline": 3,
+      "ReclaML_02_Model_Comparison": 16,
+      "ReclaML_03_Optimization": 15,
+      "ReclaML_04_API_Benchmark": 14,
+      "ReclaML_05_RAG_Evaluation": 4
+    },
+    "registry": {
+      "baseline": {
+        "version": "1",
+        "run_id": "3550b904f20b4a0f806e9c40dfe329be",
+        "sha256": "c59f63846f98526afd1951d7364e4979876e8a95132047fb3b9660423b1ae924",
+        "max_score_gap": 0.0,
+        "examples": 17,
+        "classes": 8,
+        "observed_top1": 8,
+        "sample_category": "Prêt immobilier",
+        "sample_score": 0.9470888917235619
+      },
+      "champion": {
+        "version": "2",
+        "run_id": "565d93a0609e4fb39c75f365ffc52cb3",
+        "sha256": "32df0cd2539f0efe79e0c4df3bdecf1b233dd85c9d21e75869cb4ffb010f82bf",
+        "max_score_gap": 0.0,
+        "examples": 17,
+        "classes": 8,
+        "observed_top1": 8,
+        "sample_category": "Prêt immobilier",
+        "sample_score": 0.9968044864472249
+      }
+    }
+  },
+  "pipeline": {
+    "validation_f1_macro": 0.8211312975095705,
+    "validation_accuracy": 0.8486666666666667,
+    "rag_document_decisions": 0.825,
+    "valid_citations": 30
+  },
+  "refit": {
+    "validation_accuracy": 0.8486666666666667,
+    "validation_f1_macro": 0.8211312975095705,
+    "sizes": [
+      84000,
+      18000,
+      18000
+    ],
+    "sha256_sample": "53a91a8ded755b6b121afb809f01a92e2987d68a7ea7cd26fa8be207dd7ba29b",
+    "fit_with_tfidf_s": 29.152489375002915,
+    "sha256": "5c5b3db26f55c858e80636eda3a8f56e171ae3a5083d2d936d2cdfd270f63e46",
+    "same_bytes": false,
+    "max_probability_gap": 0.0,
+    "different_labels": 0,
+    "accuracy_delta": 0.0,
+    "balanced_accuracy_delta": 0.0,
+    "precision_macro_delta": 0.0,
+    "recall_macro_delta": 0.0,
+    "f1_macro_delta": 0.0,
+    "f1_weighted_delta": 0.0
+  },
+  "main_unchanged": true
+}

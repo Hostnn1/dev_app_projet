@@ -1,0 +1,30 @@
+{
+  "sgd": {
+    "sha256": "c59f63846f98526afd1951d7364e4979876e8a95132047fb3b9660423b1ae924",
+    "features": 17523,
+    "classes": [
+      "Autres prêts",
+      "Carte bancaire",
+      "Compte bancaire",
+      "Dossier de crédit",
+      "Prêt immobilier",
+      "Prêt étudiant",
+      "Recouvrement",
+      "Transfert et monnaie virtuelle"
+    ]
+  },
+  "logistic": {
+    "sha256": "32df0cd2539f0efe79e0c4df3bdecf1b233dd85c9d21e75869cb4ffb010f82bf",
+    "features": 90000,
+    "classes": [
+      "Autres prêts",
+      "Carte bancaire",
+      "Compte bancaire",
+      "Dossier de crédit",
+      "Prêt immobilier",
+      "Prêt étudiant",
+      "Recouvrement",
+      "Transfert et monnaie virtuelle"
+    ]
+  }
+}

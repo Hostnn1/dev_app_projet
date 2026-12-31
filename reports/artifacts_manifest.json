@@ -1,0 +1,833 @@
+{
+  "reference": "e72a2e1a5f0556ff4c86735af4389a1dd663defa",
+  "ollama": {
+    "qwen2.5:3b": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+    "bge-m3:latest": "7907646426070047a77226ac3e684fbbe8410524f7b4a74d02837e43f2146bab"
+  },
+  "resources": [
+    {
+      "path": "data/raw/complaints.zip",
+      "type": "dataset",
+      "bytes": 184119866,
+      "sha256": "a2ee5d14aae1dba483e70ae94a96af7f401a09fb1011028f44bc59a32138f453",
+      "versioning": "DVC",
+      "mlflow": "01/02/03"
+    },
+    {
+      "path": "models/classifier.joblib",
+      "type": "baseline",
+      "bytes": 1286850,
+      "sha256": "c59f63846f98526afd1951d7364e4979876e8a95132047fb3b9660423b1ae924",
+      "versioning": "DVC",
+      "mlflow": "01/04"
+    },
+    {
+      "path": "models/experiments/phase3/ComplementNB.joblib",
+      "type": "phase3",
+      "bytes": 2173353,
+      "sha256": "14c6568cce135dbf0cd81935d4c1acf2ef9a3cfafc2518333e5bff024e421502",
+      "versioning": "DVC",
+      "mlflow": "02/ComplementNB"
+    },
+    {
+      "path": "models/experiments/phase3/Dummy.joblib",
+      "type": "phase3",
+      "bytes": 207223,
+      "sha256": "c494daa45dd1258d87f89ff65c057744f8c01661eb73cddd2684dd08a83dc20d",
+      "versioning": "DVC",
+      "mlflow": "02/Dummy"
+    },
+    {
+      "path": "models/experiments/phase3/LinearSVC-CV.joblib",
+      "type": "phase3",
+      "bytes": 3344949,
+      "sha256": "a5d43528eb5d7eec9fdcc257ea6916754c23ce034b4484f6b4a2d40f2b2db8b0",
+      "versioning": "DVC",
+      "mlflow": "02/LinearSVC-CV"
+    },
+    {
+      "path": "models/experiments/phase3/LinearSVC-balanced.joblib",
+      "type": "phase3",
+      "bytes": 1290635,
+      "sha256": "c2dc3085713dc821083da4ad0dbaed7474fc9a2d588bd7b9628d9c667c5011b3",
+      "versioning": "DVC",
+      "mlflow": "02/LinearSVC-balanced"
+    },
+    {
+      "path": "models/experiments/phase3/LinearSVC-cal.joblib",
+      "type": "phase3",
+      "bytes": 6117244,
+      "sha256": "e1986156a04c33006b3a6ec45fb591a53f348a8c9034e53cd5aeb88e853c9d09",
+      "versioning": "DVC",
+      "mlflow": "02/LinearSVC-cal"
+    },
+    {
+      "path": "models/experiments/phase3/LinearSVC-search.json",
+      "type": "phase3",
+      "bytes": 12462,
+      "sha256": "f9454061538a32f37be79848124066eb08d4026f505eba3677e9595634263d7b",
+      "versioning": "DVC",
+      "mlflow": "02/03/04"
+    },
+    {
+      "path": "models/experiments/phase3/LinearSVC.joblib",
+      "type": "phase3",
+      "bytes": 1290877,
+      "sha256": "cbd08b4251dd307f6610c65985188a6a5607ca0afaf2e164f4510f93aa3d952e",
+      "versioning": "DVC",
+      "mlflow": "02/LinearSVC"
+    },
+    {
+      "path": "models/experiments/phase3/LogisticRegression-CV.joblib",
+      "type": "phase3",
+      "bytes": 6688783,
+      "sha256": "32df0cd2539f0efe79e0c4df3bdecf1b233dd85c9d21e75869cb4ffb010f82bf",
+      "versioning": "DVC",
+      "mlflow": "02/LogisticRegression-CV"
+    },
+    {
+      "path": "models/experiments/phase3/LogisticRegression-balanced.joblib",
+      "type": "phase3",
+      "bytes": 1286554,
+      "sha256": "b2aa4fbecd828a037057d92c3f53c28ae1f02a8e6684b4f4356055a677a025e9",
+      "versioning": "DVC",
+      "mlflow": "02/LogisticRegression-balanced"
+    },
+    {
+      "path": "models/experiments/phase3/LogisticRegression-search.json",
+      "type": "phase3",
+      "bytes": 13986,
+      "sha256": "55e33fa8f0bcdb6e3597cd562e27714ffd793606a84cede6b382fb44662dee21",
+      "versioning": "DVC",
+      "mlflow": "02/03/04"
+    },
+    {
+      "path": "models/experiments/phase3/LogisticRegression.joblib",
+      "type": "phase3",
+      "bytes": 1286480,
+      "sha256": "8add629ebb8941d13f6decfbe84b4a95ca82da3819cadc930da63a06fd3b3362",
+      "versioning": "DVC",
+      "mlflow": "02/LogisticRegression"
+    },
+    {
+      "path": "models/experiments/phase3/MultinomialNB.joblib",
+      "type": "phase3",
+      "bytes": 1769338,
+      "sha256": "029dc6647da4e3095d3a610fdc78905dd7e9b4cbbd05a2e83e0061cfc80f9ec8",
+      "versioning": "DVC",
+      "mlflow": "02/MultinomialNB"
+    },
+    {
+      "path": "models/experiments/phase3/SGD-CV.joblib",
+      "type": "phase3",
+      "bytes": 6688294,
+      "sha256": "07bef4e29f5d8d45ab3df8805216615f60da66fde611b9582064b6bc56684709",
+      "versioning": "DVC",
+      "mlflow": "02/SGD-CV"
+    },
+    {
+      "path": "models/experiments/phase3/SGD-balanced.joblib",
+      "type": "phase3",
+      "bytes": 1286717,
+      "sha256": "9c3e0488acc3e34731de395e999eab948ba1c78de241f6ff5c82a5d9a4d85e66",
+      "versioning": "DVC",
+      "mlflow": "02/SGD-balanced"
+    },
+    {
+      "path": "models/experiments/phase3/SGD-bi45.joblib",
+      "type": "phase3",
+      "bytes": 3344277,
+      "sha256": "8304b52f4cb257f7b0d0400b47417d2ef09eb99fa4bab5bb0d1855142112df65",
+      "versioning": "DVC",
+      "mlflow": "02/SGD-bi45"
+    },
+    {
+      "path": "models/experiments/phase3/SGD-bi90.joblib",
+      "type": "phase3",
+      "bytes": 6688213,
+      "sha256": "00e479680fce667d1099fc09fc08895d1777474c161c6c8dea8e88b0f37dfb05",
+      "versioning": "DVC",
+      "mlflow": "02/SGD-bi90"
+    },
+    {
+      "path": "models/experiments/phase3/SGD-search.json",
+      "type": "phase3",
+      "bytes": 14533,
+      "sha256": "e8c2fb9fb275767a3e4f4d6eec651b3c70ec3ff1f327cee1ff98b89b08a4aed4",
+      "versioning": "DVC",
+      "mlflow": "02/03/04"
+    },
+    {
+      "path": "models/experiments/phase3/SGD-uni10.joblib",
+      "type": "phase3",
+      "bytes": 740521,
+      "sha256": "a96fd226292972d8f450885211cb3f19079878c6960489312ebf0a44146b6919",
+      "versioning": "DVC",
+      "mlflow": "02/SGD-uni10"
+    },
+    {
+      "path": "models/experiments/phase3/SGD.joblib",
+      "type": "phase3",
+      "bytes": 1286849,
+      "sha256": "bce233c0de00fa443d5d7febe8b6b84b08ea27572db68575021806b5af77f111",
+      "versioning": "DVC",
+      "mlflow": "02/SGD"
+    },
+    {
+      "path": "models/experiments/phase3/baseline.json",
+      "type": "phase3",
+      "bytes": 111489,
+      "sha256": "3e376175c4053ae1b880269a943adde345ea6e4d6504c11798aace6f19559de7",
+      "versioning": "DVC",
+      "mlflow": "02/03/04"
+    },
+    {
+      "path": "models/experiments/phase3/candidate.joblib",
+      "type": "phase3",
+      "bytes": 6688783,
+      "sha256": "32df0cd2539f0efe79e0c4df3bdecf1b233dd85c9d21e75869cb4ffb010f82bf",
+      "versioning": "DVC",
+      "mlflow": "02/LogisticRegression-CV"
+    },
+    {
+      "path": "models/experiments/phase3/progress.json",
+      "type": "phase3",
+      "bytes": 111454,
+      "sha256": "970f90122f1c1dcff68838ffb176d2cb26c7338ddc5f787929243a33f870dfed",
+      "versioning": "DVC",
+      "mlflow": "02/03/04"
+    },
+    {
+      "path": "models/experiments/phase3/selection.json",
+      "type": "phase3",
+      "bytes": 598,
+      "sha256": "c1835d40733cb8e10b82265ee74f223b55ff1a181f4fca357a66da7d01d5bd79",
+      "versioning": "DVC",
+      "mlflow": "02/03/04"
+    },
+    {
+      "path": "models/experiments/phase3/validated.json",
+      "type": "phase3",
+      "bytes": 158881,
+      "sha256": "cf99664d6b4593c2e693e875acdc9f23998f58d5227b13e890e2e066d04d3858",
+      "versioning": "DVC",
+      "mlflow": "02/03/04"
+    },
+    {
+      "path": "notebooks/01_EDA_Preprocessing.ipynb",
+      "type": "notebook",
+      "bytes": 683625,
+      "sha256": "21149b75d3b3b5eddd787856c80f0ed3b0ea918956ab524f17811079fa274394",
+      "versioning": "Git",
+      "mlflow": "audit"
+    },
+    {
+      "path": "notebooks/02_Model_Training_Evaluation.ipynb",
+      "type": "notebook",
+      "bytes": 1041358,
+      "sha256": "dd310c076e3f1bf1c7cfa58f23275c825121de877155a4b1984f180a3ed12233",
+      "versioning": "Git",
+      "mlflow": "audit"
+    },
+    {
+      "path": "notebooks/03_RAG_Assistant_Evaluation.ipynb",
+      "type": "notebook",
+      "bytes": 1826851,
+      "sha256": "eead50432c94b0197f95a23cb6ae432bbbc29701bc97bb1fb62f4b153d8b93da",
+      "versioning": "Git",
+      "mlflow": "audit"
+    },
+    {
+      "path": "knowledge/CGV.md",
+      "type": "document",
+      "bytes": 3332,
+      "sha256": "432fef4c5dd97e73052c80e36b93232a25dd8017b091615edbcdc0b59134a15d",
+      "versioning": "Git",
+      "mlflow": "05"
+    },
+    {
+      "path": "knowledge/FAQ.md",
+      "type": "document",
+      "bytes": 4962,
+      "sha256": "da85153fd091e500bf5fe393b2200e4ea2a9ef7ba0bc38d83508bee7076be20a",
+      "versioning": "Git",
+      "mlflow": "05"
+    },
+    {
+      "path": "evaluation/test.json",
+      "type": "annotations",
+      "bytes": 9691,
+      "sha256": "0d612e5b037af94b06f6926fb6da8b3020434c93d27a07a1e968a8b7b728e12d",
+      "versioning": "Git",
+      "mlflow": "05"
+    },
+    {
+      "path": "evaluation/validation.json",
+      "type": "annotations",
+      "bytes": 8861,
+      "sha256": "d46e7f4658ae00b0c090fc0214e88002a3db66f3ed526d18023afdf2a5670f68",
+      "versioning": "Git",
+      "mlflow": "05"
+    },
+    {
+      "path": "reports/results.json",
+      "type": "scores",
+      "bytes": 5966,
+      "sha256": "156149a0e399f5079d17a93c2cdfb9ab435e80ab06876078f10684b7d2469f15",
+      "versioning": "Git",
+      "mlflow": "01"
+    },
+    {
+      "path": "reports/phase1.md",
+      "type": "report",
+      "bytes": 3322,
+      "sha256": "deebf74cc1aac1925b506506595a5eb316623401347654b599deb6f937381915",
+      "versioning": "Git",
+      "mlflow": "01"
+    },
+    {
+      "path": "reports/phase2_eda.md",
+      "type": "report",
+      "bytes": 24833,
+      "sha256": "4bb95d08af8c2e6e15e7dadf42649d9f0f31892f2fc1e6e4884d22e7e955c59c",
+      "versioning": "Git",
+      "mlflow": "01/02"
+    },
+    {
+      "path": "reports/phase3_ml.md",
+      "type": "report",
+      "bytes": 34832,
+      "sha256": "51b0d8c7749ded8b4f5036f1ad803576212d20101073342ccd78f2f39a981efe",
+      "versioning": "Git",
+      "mlflow": "02/03"
+    },
+    {
+      "path": "reports/phase3_results.json",
+      "type": "report",
+      "bytes": 179614,
+      "sha256": "4de6a06c7c71093449d54da190a40bb05b746760bdaa9dd519e8e1ccfc63bc07",
+      "versioning": "Git",
+      "mlflow": "02/03"
+    },
+    {
+      "path": "reports/phase3_selection.json",
+      "type": "report",
+      "bytes": 598,
+      "sha256": "c1835d40733cb8e10b82265ee74f223b55ff1a181f4fca357a66da7d01d5bd79",
+      "versioning": "Git",
+      "mlflow": "02/03"
+    },
+    {
+      "path": "reports/phase3_soutenance.md",
+      "type": "report",
+      "bytes": 4323,
+      "sha256": "fa93373f30c494d4af6f7cd2a312541ac41d3b966e4d726781bb877c770e1f5e",
+      "versioning": "Git",
+      "mlflow": "02/03"
+    },
+    {
+      "path": "reports/phase4_api.md",
+      "type": "report",
+      "bytes": 14912,
+      "sha256": "f9a9c12245155e190e6dd50ac27cd7d2e78c7a51a472fc66e6e0203869b992d3",
+      "versioning": "Git",
+      "mlflow": "04"
+    },
+    {
+      "path": "reports/phase4_benchmark.json",
+      "type": "report",
+      "bytes": 5239,
+      "sha256": "ef48f514e83b543d6212fe22d5cef48e4b324c4c300c06fc7b1acd6458cddc3c",
+      "versioning": "Git",
+      "mlflow": "04"
+    },
+    {
+      "path": "reports/phase4_study.json",
+      "type": "report",
+      "bytes": 7270,
+      "sha256": "8adf35c92a53306532f74fe245a88dc9057db9d23963a8171c86bb4ee602005b",
+      "versioning": "Git",
+      "mlflow": "04"
+    },
+    {
+      "path": "reports/phase5_ui.md",
+      "type": "report",
+      "bytes": 15372,
+      "sha256": "29c0fbbfe5e2a1ccafb2b3178218743b12ca23e6dcaf8f3f1cb1c34c41272633",
+      "versioning": "Git",
+      "mlflow": "audit"
+    },
+    {
+      "path": "reports/phase6_latency.json",
+      "type": "report",
+      "bytes": 1125,
+      "sha256": "b7b8c2ed2d5a2ec1e32737d2a15dd4faa901ca15571d4b48f83e39e3a002ac0b",
+      "versioning": "Git",
+      "mlflow": "05"
+    },
+    {
+      "path": "reports/phase6_models.json",
+      "type": "report",
+      "bytes": 1772,
+      "sha256": "413b60a6818ba4c8530235d104365dbf11a9a4a38ff63f04cc004ecfaec3217e",
+      "versioning": "Git",
+      "mlflow": "05"
+    },
+    {
+      "path": "reports/phase6_rag.md",
+      "type": "report",
+      "bytes": 22797,
+      "sha256": "0fea4b0d35e8fe3f04c1f09ae1229a0c22ea69b7386f5760b2ae644a648a9641",
+      "versioning": "Git",
+      "mlflow": "05"
+    },
+    {
+      "path": "reports/phase6_results.json",
+      "type": "report",
+      "bytes": 79379,
+      "sha256": "f0f5531020966e681e70dc1ad098b27286da9ee335b3e28a150cf77b5b5b0048",
+      "versioning": "Git",
+      "mlflow": "05"
+    },
+    {
+      "path": "reports/phase6_review.csv",
+      "type": "report",
+      "bytes": 1707,
+      "sha256": "826fe06c1761552e579eb91b6a8a717520ca5bb431b8a5e9ac8aa9feddc2aab7",
+      "versioning": "Git",
+      "mlflow": "05"
+    },
+    {
+      "path": "reports/phase6_selection.json",
+      "type": "report",
+      "bytes": 78476,
+      "sha256": "a63e4dcc712b47faf6f929f9ebc68bc6e616452ea1140943c3f370936d80b3fc",
+      "versioning": "Git",
+      "mlflow": "05"
+    },
+    {
+      "path": "reports/model_comparison.csv",
+      "type": "comparison",
+      "bytes": 27700,
+      "sha256": "6b144f443fb24b8b4fe7dee6adc8ea6a3d7d73705c9b70208c9807c4e0a2760b",
+      "versioning": "Git",
+      "mlflow": "02"
+    },
+    {
+      "path": "reports/rag_comparison.csv",
+      "type": "comparison",
+      "bytes": 827,
+      "sha256": "42ec323d22660b322a1e91fa7f3747e688f74986287737ffd49212a5c2f8156c",
+      "versioning": "Git",
+      "mlflow": "05"
+    },
+    {
+      "path": "reports/figures/phase2/01_valeurs_manquantes.png",
+      "type": "figure",
+      "bytes": 305843,
+      "sha256": "cd4fd6c9d7cb35a191a1ad8519aa62004f0a04a06fd61dbede23a0c6f5f2c56a",
+      "versioning": "Git",
+      "mlflow": "01/02"
+    },
+    {
+      "path": "reports/figures/phase2/02_produits.png",
+      "type": "figure",
+      "bytes": 352376,
+      "sha256": "f66309c6b7d00ac4c62ec6e26ea6429eaf3928752f4771d4adb5a73142a44c4c",
+      "versioning": "Git",
+      "mlflow": "01/02"
+    },
+    {
+      "path": "reports/figures/phase2/03_longueurs.png",
+      "type": "figure",
+      "bytes": 160777,
+      "sha256": "5a2dd5fd1943bb4e333f1147193c1b625775b512173497a820c39065af96fda0",
+      "versioning": "Git",
+      "mlflow": "01/02"
+    },
+    {
+      "path": "reports/figures/phase2/04_normalisation.png",
+      "type": "figure",
+      "bytes": 152089,
+      "sha256": "101a8533a80ccea6b1de1b196c9699dd9066bb0bee427628639d79d8e7e700dd",
+      "versioning": "Git",
+      "mlflow": "01/02"
+    },
+    {
+      "path": "reports/figures/phase2/05_filtrage.png",
+      "type": "figure",
+      "bytes": 182541,
+      "sha256": "4a60c59c759dbaef1dff6a164fc4056df545bbccd6f507b2073a9cb60c44aedd",
+      "versioning": "Git",
+      "mlflow": "01/02"
+    },
+    {
+      "path": "reports/figures/phase2/06_familles.png",
+      "type": "figure",
+      "bytes": 225338,
+      "sha256": "aa1ef46bcb2ea792b3edd379482b816b6caa7f7c6bd55f91a0adc101f5cd1081",
+      "versioning": "Git",
+      "mlflow": "01/02"
+    },
+    {
+      "path": "reports/figures/phase2/07_partitions.png",
+      "type": "figure",
+      "bytes": 108920,
+      "sha256": "c7ef4ad01e46304237f7cf6f88287de463a032db81e1b23d2c6fef8e6da04db4",
+      "versioning": "Git",
+      "mlflow": "01/02"
+    },
+    {
+      "path": "reports/figures/phase3/01_accuracy.png",
+      "type": "figure",
+      "bytes": 156307,
+      "sha256": "0fc20c7d6cb6b331b467b11018e90c94030f623065f1269b6b316d6ed871bc93",
+      "versioning": "Git",
+      "mlflow": "02/03"
+    },
+    {
+      "path": "reports/figures/phase3/02_f1_macro.png",
+      "type": "figure",
+      "bytes": 153968,
+      "sha256": "3666e507a9a091e992ac5676e409bafad0119c961b7abd9f40dd373cd96eaa29",
+      "versioning": "Git",
+      "mlflow": "02/03"
+    },
+    {
+      "path": "reports/figures/phase3/03_entrainement.png",
+      "type": "figure",
+      "bytes": 144649,
+      "sha256": "485592008462e35ca103df9e19eaf70ea12535228ff1afa4a7cac417172dd191",
+      "versioning": "Git",
+      "mlflow": "02/03"
+    },
+    {
+      "path": "reports/figures/phase3/04_inference.png",
+      "type": "figure",
+      "bytes": 140881,
+      "sha256": "c0640e5fe0848c4944ebadd6ff1e552d0dbfcaca86c2f795adbb8bc1a76e0e18",
+      "versioning": "Git",
+      "mlflow": "02/03"
+    },
+    {
+      "path": "reports/figures/phase3/05_confusion_brute.png",
+      "type": "figure",
+      "bytes": 310124,
+      "sha256": "4ebc64cf31b2022b1f2403e9a2df3d6103f6b815fa6ee9e19a2b7fbb5f34aee5",
+      "versioning": "Git",
+      "mlflow": "02/03"
+    },
+    {
+      "path": "reports/figures/phase3/06_confusion_normalisee.png",
+      "type": "figure",
+      "bytes": 428674,
+      "sha256": "e10fbedd8edb792aa52729b27001a3347a4a87c986ae0f16e0906fdf36eb372b",
+      "versioning": "Git",
+      "mlflow": "02/03"
+    },
+    {
+      "path": "reports/figures/phase3/07_scores_classes.png",
+      "type": "figure",
+      "bytes": 185112,
+      "sha256": "263d7a1497119da42c9c9f8652a76d6305f53d73259801d0f1d959890bcb24d7",
+      "versioning": "Git",
+      "mlflow": "02/03"
+    },
+    {
+      "path": "reports/figures/phase3/08_optimisation.png",
+      "type": "figure",
+      "bytes": 167287,
+      "sha256": "dce23a00f1eea602ddcee1159a8589f07cd58ac2bc9021c5c20af27ece61f427",
+      "versioning": "Git",
+      "mlflow": "02/03"
+    },
+    {
+      "path": "reports/figures/phase3/09_minoritaires.png",
+      "type": "figure",
+      "bytes": 175522,
+      "sha256": "60f4054fb2d0bb0c914058517e305c280706bc65867a88698af873b0ec002a45",
+      "versioning": "Git",
+      "mlflow": "02/03"
+    },
+    {
+      "path": "reports/figures/phase3/10_termes.png",
+      "type": "figure",
+      "bytes": 290413,
+      "sha256": "dd86ce02924dbd5003b1da087bfdd56a9d49c62ed5c854adb706a46256ea53b1",
+      "versioning": "Git",
+      "mlflow": "02/03"
+    },
+    {
+      "path": "reports/figures/phase3/11_calibration.png",
+      "type": "figure",
+      "bytes": 322572,
+      "sha256": "d00b0bed20b06f26f3df2cec3a964f75e98a97b6b6ce0ab3cd6db5f7945f9805",
+      "versioning": "Git",
+      "mlflow": "02/03"
+    },
+    {
+      "path": "reports/figures/phase4/01_seuil_couverture.png",
+      "type": "figure",
+      "bytes": 271060,
+      "sha256": "34de14b0343609ed33c82bc2aa77f3ff5afe0553261d9a42b03aafd8a236e362",
+      "versioning": "Git",
+      "mlflow": "04"
+    },
+    {
+      "path": "reports/figures/phase4/02_latences.png",
+      "type": "figure",
+      "bytes": 215728,
+      "sha256": "019c5f1a2c0be63445795f5663345961414ac266e86c024edc6952f953b3a778",
+      "versioning": "Git",
+      "mlflow": "04"
+    },
+    {
+      "path": "reports/figures/phase4/03_longueurs.png",
+      "type": "figure",
+      "bytes": 198752,
+      "sha256": "8b38b0442c2275f51142bd48117bc4de168f0c18eee293052be9c5d8d216d4ee",
+      "versioning": "Git",
+      "mlflow": "04"
+    },
+    {
+      "path": "reports/figures/phase6/01_architecture.png",
+      "type": "figure",
+      "bytes": 182174,
+      "sha256": "cabc4a3c6bf1f19aa455b429223cb72131b56a52b89166258b14659a6ef089c9",
+      "versioning": "Git",
+      "mlflow": "05"
+    },
+    {
+      "path": "reports/figures/phase6/02_documents.png",
+      "type": "figure",
+      "bytes": 91336,
+      "sha256": "40bcc38a849d905a1c43d3e2b9ada0c733f527469ad68b2d246452cb068dd4ab",
+      "versioning": "Git",
+      "mlflow": "05"
+    },
+    {
+      "path": "reports/figures/phase6/03_tailles.png",
+      "type": "figure",
+      "bytes": 119758,
+      "sha256": "670e017df13a84bedbd0f62bba02e1fb51c818d3e388fd928a335af810403321",
+      "versioning": "Git",
+      "mlflow": "05"
+    },
+    {
+      "path": "reports/figures/phase6/04_comparaison.png",
+      "type": "figure",
+      "bytes": 131882,
+      "sha256": "1bdbfdfdbb8c6ec127f55edb356773d99636e4aa95064c16e316cc4200f2376c",
+      "versioning": "Git",
+      "mlflow": "05"
+    },
+    {
+      "path": "reports/figures/phase6/05_hits.png",
+      "type": "figure",
+      "bytes": 138935,
+      "sha256": "1985706d547c941f70e226fb446936965d39368c31278a22acf2bb8059c385ae",
+      "versioning": "Git",
+      "mlflow": "05"
+    },
+    {
+      "path": "reports/figures/phase6/06_mrr.png",
+      "type": "figure",
+      "bytes": 98970,
+      "sha256": "30ce78ef15265ee52099bc9284a96cf6d3b53ad0b477371e6c7964fb6ef4c7d9",
+      "versioning": "Git",
+      "mlflow": "05"
+    },
+    {
+      "path": "reports/figures/phase6/07_types.png",
+      "type": "figure",
+      "bytes": 150395,
+      "sha256": "600af699e227f4a59854c64f145061df7319ecc3fe0d89b28079efc00f50ca5a",
+      "versioning": "Git",
+      "mlflow": "05"
+    },
+    {
+      "path": "reports/figures/phase6/08_abstention.png",
+      "type": "figure",
+      "bytes": 138314,
+      "sha256": "5df590c99e269cda99033fcff01fda303ae09b2b09f3df1577dd3cd95cd5748a",
+      "versioning": "Git",
+      "mlflow": "05"
+    },
+    {
+      "path": "reports/figures/phase6/09_latences.png",
+      "type": "figure",
+      "bytes": 165691,
+      "sha256": "1aa49abd0fe65384f17052f198c3691815a4d129284f8f8394bcbaa2e3c59b0d",
+      "versioning": "Git",
+      "mlflow": "05"
+    },
+    {
+      "path": "reports/figures/phase6/10_erreurs.png",
+      "type": "figure",
+      "bytes": 101600,
+      "sha256": "71feb282f366f82eebcac3a84750830ec0769a614bab2de89b270eaa5f21d1c5",
+      "versioning": "Git",
+      "mlflow": "05"
+    },
+    {
+      "path": "src/__init__.py",
+      "type": "code",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "versioning": "Git",
+      "mlflow": "inference"
+    },
+    {
+      "path": "src/api.py",
+      "type": "code",
+      "bytes": 4122,
+      "sha256": "b7c4f04763726b4bff79f30a307b59875987c2b93162e5cfab087aa78650140d",
+      "versioning": "Git",
+      "mlflow": "inference"
+    },
+    {
+      "path": "src/audit.py",
+      "type": "code",
+      "bytes": 1460,
+      "sha256": "7bbb8481394ae51ca3ea80433ea86d7c50b87e94b689ce23a546c7a320ba9575",
+      "versioning": "Git",
+      "mlflow": "inference"
+    },
+    {
+      "path": "src/auth.py",
+      "type": "code",
+      "bytes": 1444,
+      "sha256": "575d5682c0fdd8018bde21f1dfcec4bcbaca411cb64391936d6f778aff64b317",
+      "versioning": "Git",
+      "mlflow": "inference"
+    },
+    {
+      "path": "src/config.py",
+      "type": "code",
+      "bytes": 5314,
+      "sha256": "bf090e435c57213a1db2a5a5504ed5b8f7be2080b76b99cc5a224cf719019c5d",
+      "versioning": "Git",
+      "mlflow": "inference"
+    },
+    {
+      "path": "src/errors.py",
+      "type": "code",
+      "bytes": 2189,
+      "sha256": "dcae6437d53bcf44b77cc6d14a06afb84ec2120d6a2b607885757cd4f1d5bb21",
+      "versioning": "Git",
+      "mlflow": "inference"
+    },
+    {
+      "path": "src/middleware.py",
+      "type": "code",
+      "bytes": 4869,
+      "sha256": "4d8e42ab314e5a9e703f8780edb701e75a26e72ea72c453dd0c67f7acde6e9fd",
+      "versioning": "Git",
+      "mlflow": "inference"
+    },
+    {
+      "path": "src/ml_service.py",
+      "type": "code",
+      "bytes": 4499,
+      "sha256": "fc9950aca41749a109f68ae7bc6c17f9c4124dd9462bcb0ee4c33cb673151530",
+      "versioning": "Git",
+      "mlflow": "inference"
+    },
+    {
+      "path": "src/preprocess.py",
+      "type": "code",
+      "bytes": 388,
+      "sha256": "1e77ad0b540766c2afe5b34d13cefdb1fa2ce9750a17fa4e1fa54cc3a8c75147",
+      "versioning": "Git",
+      "mlflow": "inference"
+    },
+    {
+      "path": "src/rag.py",
+      "type": "code",
+      "bytes": 8285,
+      "sha256": "25080491065b418f49652c61b139ed114f8d27c06abb6e8fc1b9cf12dbe0cc8a",
+      "versioning": "Git",
+      "mlflow": "inference"
+    },
+    {
+      "path": "src/rag_index.py",
+      "type": "code",
+      "bytes": 6691,
+      "sha256": "91ad5966122c50fd730819ce867e3d2f528f7aae81eacc4b7802f8dfe338cbc8",
+      "versioning": "Git",
+      "mlflow": "inference"
+    },
+    {
+      "path": "src/retrieval.py",
+      "type": "code",
+      "bytes": 6463,
+      "sha256": "8f2fd5d5be002433ab22bffc81d54881bcf4c5dc2e6d6abb0595a666c1a6b461",
+      "versioning": "Git",
+      "mlflow": "inference"
+    },
+    {
+      "path": "src/routes.py",
+      "type": "code",
+      "bytes": 8040,
+      "sha256": "e3fb2c6d702023139e2dea89608f430799d7226460d75ff011693a2735286548",
+      "versioning": "Git",
+      "mlflow": "inference"
+    },
+    {
+      "path": "src/schemas.py",
+      "type": "code",
+      "bytes": 4069,
+      "sha256": "47934da93b4205c3155cc0ccb81b8e5b55653d4dd1c4308293fa5010f6ba6246",
+      "versioning": "Git",
+      "mlflow": "inference"
+    },
+    {
+      "path": "src/train.py",
+      "type": "code",
+      "bytes": 5116,
+      "sha256": "c2fdedceec28f75746139177a63181a226c490ebb2bf2f8fc87187327467f971",
+      "versioning": "Git",
+      "mlflow": "inference"
+    },
+    {
+      "path": "scripts/phase3_figures.py",
+      "type": "code",
+      "bytes": 9299,
+      "sha256": "b3989de17b1de65773ab5e1d6e276e8e806c21e869bbd73203b5b00b67405ac9",
+      "versioning": "Git",
+      "mlflow": "02/03"
+    },
+    {
+      "path": "scripts/phase3_ml.py",
+      "type": "code",
+      "bytes": 10753,
+      "sha256": "5a24d2774bd0738f770362d30265e9ed30e95f0967c3393587baec419f064bed",
+      "versioning": "Git",
+      "mlflow": "02/03"
+    },
+    {
+      "path": "scripts/phase3_search.py",
+      "type": "code",
+      "bytes": 9093,
+      "sha256": "0587d565601f8b886b80de806ede0c6d9705f507ac1df1343c248c3fbd7744a1",
+      "versioning": "Git",
+      "mlflow": "02/03"
+    },
+    {
+      "path": "scripts/run_phase3.py",
+      "type": "code",
+      "bytes": 11436,
+      "sha256": "3f5593b33ca80291e8693ec82b23777dacdf3dff61e53227e0c71b346b6b0246",
+      "versioning": "Git",
+      "mlflow": "02/03"
+    },
+    {
+      "path": "scripts/evaluate_rag.py",
+      "type": "code",
+      "bytes": 9119,
+      "sha256": "d9a69f64a7fc88624e7220a88e8daeebc2bd110fefd7edde7836998d8bf75bef",
+      "versioning": "Git",
+      "mlflow": "05"
+    }
+  ]
+}

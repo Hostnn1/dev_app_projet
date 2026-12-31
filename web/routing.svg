@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 408" fill="none">
+<title>Routage d’une réclamation vers une famille de produits</title>
+<defs>
+ <linearGradient id="face" x2=".8" y2="1"><stop stop-color="white"/><stop offset="1" stop-color="#dddeff"/></linearGradient>
+ <linearGradient id="wall"><stop stop-color="#9998ff"/><stop offset=".48" stop-color="#b7c1ff"/><stop offset=".54" stop-color="#8187ed"/><stop offset="1" stop-color="#5750bd"/></linearGradient>
+ <linearGradient id="deck" x2=".85" y2=".55"><stop stop-color="#ada9ff"/><stop offset=".47" stop-color="#746aff"/><stop offset="1" stop-color="#5244f4"/></linearGradient>
+ <linearGradient id="glass" x2="1" y2="1"><stop stop-color="#8d88ff" stop-opacity=".48"/><stop offset="1" stop-color="#5b57c8" stop-opacity=".15"/></linearGradient>
+ <linearGradient id="mint" x2="0" y2="1"><stop stop-color="#7dffef"/><stop offset="1" stop-color="#13cdbb"/></linearGradient>
+ <filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="9"/></filter>
+ <path id="tile" d="M-136 -8 -18 -67Q0 -76 18 -67L136 -8Q152 0 136 8L18 67Q0 76 -18 67L-136 8Q-152 0 -136 -8"/>
+ <path id="edge" d="M-144 0v12q0 5 8 9l118 59q18 9 36 0l118-59q8-4 8-9V0"/>
+ <g id="chip">
+   <use href="#edge" fill="#443bc2"/>
+   <use href="#tile" fill="url(#deck)" stroke="#bebaff" stroke-width="2"/>
+ </g>
+ <g id="pad" stroke="#abaaff" stroke-width="2">
+   <use href="#edge" fill="#383782"/><use href="#tile" fill="url(#glass)"/>
+ </g>
+ <path id="line" d="M158 99 268 154M452 154 562 99M156 292 276 232M444 232 564 292M360 222v108"/>
+ <circle id="light" r="4" fill="#fff" stroke="#9593ff" stroke-width="2"/>
+ <g id="node"><use href="#pad" transform="scale(.38)"/></g>
+</defs>
+<use href="#line" stroke="#868aff" stroke-width="4" filter="url(#glow)"/>
+<use href="#line" stroke="#a3a3ff" stroke-width="2" stroke-dasharray="5 6"/>
+<use href="#light" x="223" y="131"/><use href="#light" x="516" y="122"/>
+<use href="#light" x="203" y="268"/><use href="#light" x="498" y="259"/>
+<use href="#node" x="136" y="88"/><use href="#node" x="584" y="88"/>
+<use href="#node" x="135" y="303"/><use href="#node" x="585" y="303"/><use href="#node" x="360" y="350"/>
+<g stroke="#e0dfff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+ <g transform="matrix(1.15 -.58 1.15 .58 108 88)"><path d="M3 10 12 3 21 10V21H3ZM9 21v-8h6v8"/></g>
+ <g transform="matrix(1.15 .58 -1.15 .58 584 74)"><rect x="1" y="4" width="22" height="16" rx="2"/><path d="M1 9H23M5 16h3"/></g>
+ <g transform="matrix(1.15 .58 -1.15 .58 135 289)"><path d="M1 9 12 3 23 9 12 15ZM5 12v6q7 5 14 0v-6M23 9v7"/></g>
+ <g transform="matrix(1.15 -.58 1.15 .58 557 303)"><path d="M1 8 12 2 23 8ZM2 21H22M5 11v7m7-7v7m7-7v7"/></g>
+ <g transform="matrix(1.15 .58 -1.15 .58 360 336)"><path d="M3 7h18l-5-5m5 15H3l5 5"/></g>
+</g>
+<g transform="translate(360 211)">
+ <use href="#pad" transform="translate(0 9) scale(1.15)"/>
+ <use href="#tile" fill="#6352ff" filter="url(#glow)"/>
+ <use href="#chip" y="-21"/>
+ <use href="#tile" y="-48" fill="#c4c2ff" stroke="white" stroke-width="1.4" opacity=".48"/>
+ <use href="#edge" y="-75" fill="url(#wall)"/>
+ <use href="#tile" y="-75" fill="url(#face)" stroke="white" stroke-width="2"/>
+ <g transform="matrix(1.7 .85 -1.7 .85 -1 -115)">
+  <path fill="#10bbab" d="M13 29H32Q39 29 39 22V16Q43 17 43 22V34Q43 39 37 39V43L29 39H20Q13 39 13 32Z"/>
+  <path fill="#5745ed" d="M1 11Q1 2 10 2H27Q36 2 36 11V19Q36 28 27 28H15L3 35V26L1 20Z"/>
+  <path d="M10 12h17M10 19h10" stroke="white" stroke-width="3.4" stroke-linecap="round"/>
+ </g>
+ <g transform="translate(118 -103) skewY(-14)">
+  <circle r="27" fill="#00bcac" filter="url(#glow)" opacity=".5"/>
+  <circle cx="-5" cy="1" r="27" fill="#079693"/>
+  <circle r="27" fill="url(#mint)" stroke="#c4fff6" stroke-width="2"/>
+  <path d="m-12 0 8 8 16-17" stroke="#13425c" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+ </g>
+</g>
+</svg>

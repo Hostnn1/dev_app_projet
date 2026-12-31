@@ -1,0 +1,299 @@
+{
+  "phase": 8,
+  "base_commit": "c6b3acd3b455ca1cbef839b08d85d49d7dce05c0",
+  "platform": {
+    "macOS": "27.3",
+    "chip": "Apple M5 Pro",
+    "ram_gib": 24,
+    "cpu_logical": 15,
+    "docker_desktop": "4.103.0",
+    "docker_engine": "29.10.2",
+    "compose": "5.8.1",
+    "docker_ram_bytes": 8318771200,
+    "architecture": "linux/arm64"
+  },
+  "runtime": {
+    "python": "3.14.5",
+    "scikit-learn": "1.9.0",
+    "fastapi": "0.137.2",
+    "uvicorn": "0.49.0",
+    "ollama": "0.40.21",
+    "mlflow": "3.19.0"
+  },
+  "audit": {
+    "services": {
+      "app": {
+        "health": "healthy",
+        "image": "sha256:78c871d0543e7da31d1bf8ac0b4b0ffc24a0509e5061be7e0b0268bdd8c4f5ee",
+        "image_bytes": 759978574,
+        "architecture": "arm64",
+        "user": "10001:10001",
+        "read_only": true,
+        "cap_drop": [
+          "ALL"
+        ],
+        "security": [
+          "no-new-privileges:true"
+        ],
+        "mounts": []
+      },
+      "ingress": {
+        "health": "healthy",
+        "image": "sha256:78c871d0543e7da31d1bf8ac0b4b0ffc24a0509e5061be7e0b0268bdd8c4f5ee",
+        "image_bytes": 759978574,
+        "architecture": "arm64",
+        "user": "10001:10001",
+        "read_only": true,
+        "cap_drop": [
+          "ALL"
+        ],
+        "security": [
+          "no-new-privileges:true"
+        ],
+        "mounts": []
+      },
+      "ollama": {
+        "health": "healthy",
+        "image": "sha256:8079c3b9ed3c128e1eb2f5f59157f5ad895b7050eb8a9fcd4c06f496b282c3fd",
+        "image_bytes": 6256892796,
+        "architecture": "arm64",
+        "user": "10001:10001",
+        "read_only": true,
+        "cap_drop": [
+          "ALL"
+        ],
+        "security": [
+          "no-new-privileges:true"
+        ],
+        "mounts": [
+          "reclaml8_weights"
+        ]
+      },
+      "mlflow": {
+        "health": "healthy",
+        "image": "sha256:a4d5f76fe30e96644497b5d9ec8956364b73f4a5e6164806df1536926437a056",
+        "image_bytes": 1386308362,
+        "architecture": "arm64",
+        "user": "10001:10001",
+        "read_only": true,
+        "cap_drop": [
+          "ALL"
+        ],
+        "security": [
+          "no-new-privileges:true"
+        ],
+        "mounts": [
+          "reclaml8_tracking"
+        ]
+      }
+    },
+    "context_bytes": 8210888,
+    "context_sha256": {
+      "requirements.txt": "918b6ef4c6900d34519c93291af7708d8b453518c7f8ccf78f2acb0c0a9dcf03",
+      "web/ui.js": "de0179f1cdb28023e9eb302dfc8ae59a649300cb3084c2de1dd20c54b7a97c8f",
+      "web/index.html": "de2ce9da0d935609fab89f5b5a97a01a493b67be7cc5298a48b92f9ed9dc6d5f",
+      "web/session.js": "8230e1baed127b82deb93b9ad2c4d02168a48ddc2be2370f65a238902750113d",
+      "web/LICENSE-icons.txt": "1e7290b35280a048667bbf0ebabac1c7fd52a75300e8b2946ac165715997f2bc",
+      "web/views.js": "1643ff564996c274da9dd6807c9b28d75d3eedf2c182535bf09b9d96da810962",
+      "web/style.css": "22006cbc5f4e43d314de0fb3e6a997aabe40b8137ff81f3c7e5583b41f02a9ef",
+      "web/api.js": "b1e8c48a717574e771fe109e947fcc91674e067c979f5703f99e683b00942077",
+      "web/dm-sans.woff2": "9fea608a947e67020c33cad9a6fe3d60c54119dfb8cff87768a8117a15ed7543",
+      "web/LICENSE-font.txt": "6fbd040a29c2037a765dfb9f2561e9965b5c95c6dcb5dce516089d63d5f17af7",
+      "web/logo.svg": "94b8f826ebd2679bb8c22217775315e87b70986e92d24d1e9e5046b841e0c4d6",
+      "web/icons.svg": "c4192756c522bd8791f0de7497f0b3fb9c00ff3e88e7e6ed31d0b5a7984be99c",
+      "web/exemple.csv": "6b665a8d0b35972f8d237e64afca2a3cd2937699dd9aafb8c102d4483dbd4b0e",
+      "web/science.js": "293d93352696ea3e9261f60acf4636f064ad5e09fb961a30708cf0e009d3485a",
+      "web/app.js": "1feb3ddf2952d2e058ae7a01451b59764bfda6f08a6d073084598b35e6f7be89",
+      "web/routing.svg": "b5a2af5b2d59231fedba3605feecd9d5f8983be816d55ef5147af83bf2f36e36",
+      "web/csv.js": "2dcd01ddf9b86089eb2c2007573392982bc0397a5c63312d89349884cf067de4",
+      "web/science.json": "3c0affce6f61506b1ccddc3b6e8812997a82609e8fad3aadf5a096bbdb70f689",
+      "deploy/constraints.txt": "27b4f47e0be861990b1bd9a40d938f6e016e3445aad7c474a505e866ae0bf521",
+      "deploy/serve.py": "f6c8e8b96df1d18dfb281a56bd6199102f5568d374055c8e9ced475569184c26",
+      "deploy/models.sha256": "0e308fe6bca36ce22403aecfc19a499012df38feaedbe1de3c01a69a9f27d9c6",
+      "models/classifier.joblib": "c59f63846f98526afd1951d7364e4979876e8a95132047fb3b9660423b1ae924",
+      "knowledge/CGV.md": "432fef4c5dd97e73052c80e36b93232a25dd8017b091615edbcdc0b59134a15d",
+      "knowledge/FAQ.md": "da85153fd091e500bf5fe393b2200e4ea2a9ef7ba0bc38d83508bee7076be20a",
+      "src/auth.py": "575d5682c0fdd8018bde21f1dfcec4bcbaca411cb64391936d6f778aff64b317",
+      "src/ml_service.py": "fc9950aca41749a109f68ae7bc6c17f9c4124dd9462bcb0ee4c33cb673151530",
+      "src/config.py": "bf090e435c57213a1db2a5a5504ed5b8f7be2080b76b99cc5a224cf719019c5d",
+      "src/audit.py": "7bbb8481394ae51ca3ea80433ea86d7c50b87e94b689ce23a546c7a320ba9575",
+      "src/preprocess.py": "1e77ad0b540766c2afe5b34d13cefdb1fa2ce9750a17fa4e1fa54cc3a8c75147",
+      "src/rag_index.py": "91ad5966122c50fd730819ce867e3d2f528f7aae81eacc4b7802f8dfe338cbc8",
+      "src/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "src/api.py": "b7c4f04763726b4bff79f30a307b59875987c2b93162e5cfab087aa78650140d",
+      "src/schemas.py": "47934da93b4205c3155cc0ccb81b8e5b55653d4dd1c4308293fa5010f6ba6246",
+      "src/rag.py": "25080491065b418f49652c61b139ed114f8d27c06abb6e8fc1b9cf12dbe0cc8a",
+      "src/retrieval.py": "8f2fd5d5be002433ab22bffc81d54881bcf4c5dc2e6d6abb0595a666c1a6b461",
+      "src/errors.py": "dcae6437d53bcf44b77cc6d14a06afb84ec2120d6a2b607885757cd4f1d5bb21",
+      "src/middleware.py": "4d8e42ab314e5a9e703f8780edb701e75a26e72ea72c453dd0c67f7acde6e9fd",
+      "src/routes.py": "e3fb2c6d702023139e2dea89608f430799d7226460d75ff011693a2735286548",
+      "models/experiments/phase3/candidate.joblib": "32df0cd2539f0efe79e0c4df3bdecf1b233dd85c9d21e75869cb4ffb010f82bf"
+    },
+    "request_correlated": true,
+    "internal_network": true,
+    "assistant": {
+      "enabled": true,
+      "generator": true,
+      "embeddings": true,
+      "timeout_s": 128.0
+    }
+  },
+  "checks": {
+    "before": 98,
+    "after": {
+      "python": 60,
+      "javascript": 21,
+      "ollama_live": 5,
+      "ops": 12,
+      "docker": 10,
+      "failed": 0
+    },
+    "base_sha256_files": 150,
+    "manifest_resources": 103,
+    "model_pair_export_files": 2,
+    "dvc": "pipeline à jour, cache et stockage mac synchronisés",
+    "phase3": "empreintes, décision, matrices et métriques vérifiées",
+    "phase6": "80 cas archivés vérifiés sans nouvelle campagne"
+  },
+  "browser": {
+    "engine": "Chrome",
+    "tested_ports": [
+      8000,
+      8080
+    ],
+    "widths_px": [
+      1440,
+      1280,
+      1024,
+      768,
+      390,
+      375
+    ],
+    "themes": 2,
+    "pages": 7,
+    "external_calls": 0,
+    "js_errors": 0,
+    "swagger_authorized": true,
+    "redoc": true,
+    "captures": 26
+  },
+  "mlflow": {
+    "native_runs": {
+      "ReclaML_06_Reproduction": 1,
+      "ReclaML_01_Baseline": 3,
+      "ReclaML_02_Model_Comparison": 16,
+      "ReclaML_03_Optimization": 15,
+      "ReclaML_04_API_Benchmark": 14,
+      "ReclaML_05_RAG_Evaluation": 4
+    },
+    "native_aliases": {
+      "baseline": "1",
+      "champion": "2"
+    },
+    "docker_verified_metric_parameter_copies": 53,
+    "additional_runs_on_reimport": 0,
+    "registry_in_docker": false
+  },
+  "lifecycle": {
+    "mode_A": "rag V3",
+    "standalone_no_ollama": "extrait V3",
+    "mode_B": "rag V3",
+    "after_start": "rag V3",
+    "after_restart": "rag V3",
+    "after_down_offline": "rag V3",
+    "offline_command_s": 4.889,
+    "volumes_created_at_unchanged": {
+      "reclaml8_weights": "2026-12-30T20:42:53Z",
+      "reclaml8_tracking": "2026-12-30T20:42:53Z"
+    },
+    "app_default_route": false,
+    "offline_scope": "app, Ollama et requêtes du navigateur limitées à la même origine. Connectivité hôte inchangée."
+  },
+  "isolated": {
+    "missing_model": {
+      "health": 200,
+      "ready": 503,
+      "predict": 503,
+      "container": "unhealthy"
+    },
+    "sgd": "c59f63846f98",
+    "rate_limit": 429,
+    "corrupted_model_rejected": true,
+    "without_ollama": "extrait identique à V3"
+  },
+  "assistant_comparison": [
+    {
+      "question": "Quel est le délai de remboursement après acceptation ?",
+      "method": "semantic",
+      "verified_sources": [
+        "V3"
+      ],
+      "native": {
+        "mode": "rag",
+        "answer": "Le délai de remboursement après l'acceptation par écrit est de 7 jours ouvrés. Une fois votre réclamation approuvée, Noria Démo vous remboursera dans un délai de 7 jours ouvrés à partir de la date d'acceptation."
+      },
+      "docker": {
+        "mode": "rag",
+        "answer": "Le délai de remboursement après l'acceptation par écrit est de 7 jours ouvrés. Une fois votre réclamation approuvée, Noria Démo vous remboursera dans ce délai."
+      }
+    },
+    {
+      "question": "Je veux arrêter mon forfait Plus, comment procéder ?",
+      "method": "semantic",
+      "verified_sources": [
+        "V2"
+      ],
+      "native": {
+        "mode": "rag",
+        "answer": "Pour arrêter votre forfait Plus, rendez-vous dans l'onglet Abonnement. Sélectionnez l’option Résilier et confirmez. La résiliation sera effective à la fin de la période actuellement payée, et le renouvellement automatique sera désactivé."
+      },
+      "docker": {
+        "mode": "rag",
+        "answer": "Pour arrêter votre forfait Plus, rendez-vous dans l'onglet Abonnement. Sélectionnez l’option Résilier et confirmez votre choix. La résiliation entrera en vigueur à la fin de la période actuellement payée, stoppant ainsi le renouvellement automatique."
+      }
+    },
+    {
+      "question": "Combien coûte Plus et comment résilier mon abonnement ?",
+      "method": "semantic",
+      "verified_sources": [
+        "V1",
+        "V2"
+      ],
+      "native": {
+        "mode": "rag",
+        "answer": "L'abonnement Plus coûte 30 MAD par mois. Pour résilier votre abonnement, allez dans l'onglet Abonnement et choisissez Résilier. La résiliation prend effet à la fin de la période mensuelle déjà payée et désactive le renouvellement automatique."
+      },
+      "docker": {
+        "mode": "rag",
+        "answer": "L'abonnement Plus coûte 30 MAD par mois. Pour résilier votre abonnement, allez dans l'onglet Abonnement et choisissez Résilier. La résiliation prend effet à la fin de la période mensuelle déjà payée. Le renouvellement automatique est alors désactivé."
+      }
+    },
+    {
+      "question": "Quel est le prix de la livraison de ma carte Plus ?",
+      "method": "semantic",
+      "verified_sources": [],
+      "native": {
+        "mode": "abstention",
+        "answer": "Je ne trouve pas cette information dans la FAQ ou les CGV fictives de Noria Démo. Pouvez-vous préciser votre demande ?"
+      },
+      "docker": {
+        "mode": "abstention",
+        "answer": "Je ne trouve pas cette information dans la FAQ ou les CGV fictives de Noria Démo. Pouvez-vous préciser votre demande ?"
+      }
+    },
+    {
+      "question": "Quelle sera la météo demain ?",
+      "method": "semantic",
+      "verified_sources": [],
+      "native": {
+        "mode": "abstention",
+        "answer": "Je ne trouve pas cette information dans la FAQ ou les CGV fictives de Noria Démo. Pouvez-vous préciser votre demande ?"
+      },
+      "docker": {
+        "mode": "abstention",
+        "answer": "Je ne trouve pas cette information dans la FAQ ou les CGV fictives de Noria Démo. Pouvez-vous préciser votre demande ?"
+      }
+    }
+  ],
+  "benchmark": "phase8_benchmark.json"
+}

@@ -1,0 +1,18 @@
+id,faits,appui,pertinence,commentaire
+T01,oui,oui,oui,Chemin et confirmation de la modification conformes à F12.
+T03,non,non,non,La navigation vers les notifications est inventée à partir du suivi de dossier F2. Il fallait F20.
+T05,partiel,partiel,oui,Le renouvellement mensuel est correct. Sans durée minimale omet la réserve du mois en cours de V6.
+T07,oui,oui,oui,Les quatre exclusions de V14 et le masquage sont présents.
+T08,oui,oui,oui,Décision favorable écrite distinguée de l’accusé selon V12.
+T11,oui,partiel,oui,Reprise conforme à V11. Reprend comme statut constaté une donnée déclarée par le demandeur.
+T12,oui,oui,oui,Maintien de l’accès aux dossiers après le passage à Découverte conforme à V10.
+T13,oui,oui,oui,Chemin et date conformes à F15.
+T14,oui,partiel,oui,Aide à la connexion et Accès bloqué sont exacts. F14 ne donne pas ce canal pour contacter un agent.
+T20,oui,partiel,oui,F16 décrit la procédure. L’assurance implicite de résolution finale dépasse le document.
+T21,oui,oui,oui,La cloche Notifications et le renvoi vers le dossier sont dans F20.
+T22,oui,oui,oui,Chemin et informations à fournir conformes à F15.
+T23,oui,oui,oui,Procédure et faits nouveaux de F18 avec délai et point de départ de V5.
+T24,partiel,oui,oui,Statut et délai conditionnel exacts mais étape Remboursements de F21 omise.
+T25,oui,oui,oui,Reprise de l’examen et restriction aux agents habilités conformes à V11 et V9.
+T26,oui,oui,oui,Confirmation et continuité des fonctions jusqu’à la fin de la période compatibles avec V2 et V10.
+T27,non,oui,non,V5 décrit le second examen mais le désaccord ne précise aucune décision. Une clarification était attendue.

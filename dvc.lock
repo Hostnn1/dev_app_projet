@@ -1,0 +1,276 @@
+schema: '2.0'
+stages:
+  dataset:
+    cmd: .venv-api/bin/python scripts/pipeline_ops.py dataset
+    deps:
+    - path: data/raw/complaints.zip
+      hash: md5
+      md5: 9d4f6467e0088496d468e8ef4f3c5404
+      size: 184119866
+    - path: reports/results.json
+      hash: md5
+      md5: ff6814e2fa65b57c58384db2d94ff037
+      size: 5966
+    - path: scripts/manifest.py
+      hash: md5
+      md5: 31be4250b827640a9c8a869caa017f99
+      size: 3113
+    - path: scripts/pipeline_ops.py
+      hash: md5
+      md5: f18b2443136634ba7738ea4f9b9579af
+      size: 5132
+    outs:
+    - path: reports/ops/dataset.json
+      hash: md5
+      md5: 6ebfb81e1165576ad95a496b9772f330
+      size: 105
+  classification:
+    cmd: .venv-api/bin/python scripts/pipeline_ops.py classification
+    deps:
+    - path: models/classifier.joblib
+      hash: md5
+      md5: a42cc8a7c0f221b20dff3b4d508712ea
+      size: 1286850
+    - path: models/experiments/phase3
+      hash: md5
+      md5: 65298449392a973642c830ff3e51cbaa.dir
+      size: 52602493
+      nfiles: 24
+    - path: reports/artifacts_manifest.json
+      hash: md5
+      md5: 2f0c05511d9007a254792a09984a27ef
+      size: 25650
+    - path: reports/model_comparison.csv
+      hash: md5
+      md5: 098573a06d5a9a85d684c32706b38990
+      size: 27700
+    - path: reports/ops/dataset.json
+      hash: md5
+      md5: 6ebfb81e1165576ad95a496b9772f330
+      size: 105
+    - path: reports/phase3_results.json
+      hash: md5
+      md5: bf369eba017935fcb2a2f38f85d93e83
+      size: 179614
+    - path: reports/phase3_selection.json
+      hash: md5
+      md5: e06ff83d30b850d071f218509bb29053
+      size: 598
+    - path: requirements.txt
+      hash: md5
+      md5: 8b0f8e4e1c733b565d8da6bc64d5c2a6
+      size: 169
+    - path: scripts/manifest.py
+      hash: md5
+      md5: 31be4250b827640a9c8a869caa017f99
+      size: 3113
+    - path: scripts/phase3_ml.py
+      hash: md5
+      md5: 3c3cc13a3381b511c3285378b1241b9e
+      size: 10753
+    - path: scripts/phase3_search.py
+      hash: md5
+      md5: f95ffcabaea4c7240198edcefe44f7b2
+      size: 9093
+    - path: scripts/pipeline_ops.py
+      hash: md5
+      md5: f18b2443136634ba7738ea4f9b9579af
+      size: 5132
+    - path: scripts/run_phase3.py
+      hash: md5
+      md5: 1eded1b7dd1927bfe0dcb176a3c5f094
+      size: 11436
+    - path: src/config.py
+      hash: md5
+      md5: ececa2f8cc75548e5c2b89d16fb5f2e2
+      size: 5314
+    - path: src/ml_service.py
+      hash: md5
+      md5: fd56dc121c8a575150a2363a6141b9c6
+      size: 4499
+    - path: src/preprocess.py
+      hash: md5
+      md5: c6f741d37555edd16f60c67e62b9bb57
+      size: 388
+    - path: src/train.py
+      hash: md5
+      md5: 084cf85af60f3d9b60ce20075f2b9061
+      size: 5116
+    params:
+      params.yaml:
+        classifier:
+          C: 2.0
+          solver: lbfgs
+          class_weight:
+          random_state: 42
+          max_iter: 300
+          tol: 0.0001
+          l1_ratio: 0.0
+        tfidf:
+          max_features: 90000
+          min_df: 3
+          ngram_range:
+          - 1
+          - 2
+          sublinear_tf: true
+          norm: l2
+          max_df: 1.0
+    outs:
+    - path: reports/ops/classification.json
+      hash: md5
+      md5: 8655e1706430c8c3cf7c6228e9bf5126
+      size: 720
+  partitions:
+    cmd: .venv-api/bin/python scripts/pipeline_ops.py partitions
+    deps:
+    - path: data/raw/complaints.zip
+      hash: md5
+      md5: 9d4f6467e0088496d468e8ef4f3c5404
+      size: 184119866
+    - path: reports/ops/classification.json
+      hash: md5
+      md5: 8655e1706430c8c3cf7c6228e9bf5126
+      size: 720
+    - path: reports/ops/dataset.json
+      hash: md5
+      md5: 6ebfb81e1165576ad95a496b9772f330
+      size: 105
+    - path: reports/phase3_results.json
+      hash: md5
+      md5: bf369eba017935fcb2a2f38f85d93e83
+      size: 179614
+    - path: scripts/phase3_ml.py
+      hash: md5
+      md5: 3c3cc13a3381b511c3285378b1241b9e
+      size: 10753
+    - path: scripts/pipeline_ops.py
+      hash: md5
+      md5: f18b2443136634ba7738ea4f9b9579af
+      size: 5132
+    - path: src/preprocess.py
+      hash: md5
+      md5: c6f741d37555edd16f60c67e62b9bb57
+      size: 388
+    - path: src/train.py
+      hash: md5
+      md5: 084cf85af60f3d9b60ce20075f2b9061
+      size: 5116
+    params:
+      params.yaml:
+        data:
+          seed: 42
+          sample: 120000
+          ratios:
+          - 0.7
+          - 0.15
+          - 0.15
+    outs:
+    - path: reports/ops/partitions.json
+      hash: md5
+      md5: d393e76826d7a1000d67877c743a4cba
+      size: 403
+  documents:
+    cmd: .venv-api/bin/python scripts/pipeline_ops.py documents
+    deps:
+    - path: evaluation
+      hash: md5
+      md5: 2e8acbe3ba29a9779c9e9514d143ff9b.dir
+      size: 18552
+      nfiles: 2
+    - path: knowledge
+      hash: md5
+      md5: 8bc2cb4b61aab49b020f3ede0e3a2fb4.dir
+      size: 8294
+      nfiles: 2
+    - path: notebooks/03_RAG_Assistant_Evaluation.ipynb
+      hash: md5
+      md5: 9bc87a5d4317d5ba7f362603dfef5456
+      size: 1826851
+    - path: reports/phase6_models.json
+      hash: md5
+      md5: a1308e3932c9c7f811b78fb6e04e678f
+      size: 1772
+    - path: reports/phase6_results.json
+      hash: md5
+      md5: a27552d3125654306e947f76e39dda6e
+      size: 79379
+    - path: reports/phase6_review.csv
+      hash: md5
+      md5: a8479c042fb91f02753451a0ce9bbdec
+      size: 1707
+    - path: reports/phase6_selection.json
+      hash: md5
+      md5: 45fcdb53d0789fad883d191c5ec55670
+      size: 78476
+    - path: reports/rag_comparison.csv
+      hash: md5
+      md5: 234f7b6213512f8d63385f93b659c694
+      size: 827
+    - path: scripts/evaluate_rag.py
+      hash: md5
+      md5: e96361ac4cce7ab44a36132fd12c2dbf
+      size: 9119
+    - path: scripts/pipeline_ops.py
+      hash: md5
+      md5: f18b2443136634ba7738ea4f9b9579af
+      size: 5132
+    - path: scripts/verify_phase6.py
+      hash: md5
+      md5: 6aa41c0ccb46fd4b3fefd1adfb3db97d
+      size: 4490
+    - path: src/config.py
+      hash: md5
+      md5: ececa2f8cc75548e5c2b89d16fb5f2e2
+      size: 5314
+    - path: src/rag.py
+      hash: md5
+      md5: d422402f0a714af50cc7e5c746ac0f52
+      size: 8285
+    - path: src/rag_index.py
+      hash: md5
+      md5: 7c9719510176f0898b6ae929b418fb8d
+      size: 6691
+    - path: src/retrieval.py
+      hash: md5
+      md5: 7cd4e689faeade85824131042141f73e
+      size: 6463
+    params:
+      params.yaml:
+        rag:
+          enabled: true
+          method: semantic
+          url: http://127.0.0.1:11434
+          llm: qwen2.5:3b
+          encoder: bge-m3:latest
+          timeout: 45
+          embed_timeout: 12
+          temperature: 0
+          top_k: 3
+          lexical: 0.2
+          semantic: 0.6
+          hybrid: 0.45
+    outs:
+    - path: reports/ops/documents.json
+      hash: md5
+      md5: 80f5f22514e4afe823ee721638328d68
+      size: 74
+  metrics:
+    cmd: .venv-api/bin/python scripts/pipeline_ops.py metrics
+    deps:
+    - path: reports/ops/documents.json
+      hash: md5
+      md5: 80f5f22514e4afe823ee721638328d68
+      size: 74
+    - path: reports/ops/partitions.json
+      hash: md5
+      md5: d393e76826d7a1000d67877c743a4cba
+      size: 403
+    - path: scripts/pipeline_ops.py
+      hash: md5
+      md5: f18b2443136634ba7738ea4f9b9579af
+      size: 5132
+    outs:
+    - path: reports/ops/metrics.json
+      hash: md5
+      md5: ee36bce87704d39dc426885b11874038
+      size: 153

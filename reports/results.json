@@ -1,0 +1,278 @@
+{
+  "sha256": "a2ee5d14aae1dba483e70ae94a96af7f401a09fb1011028f44bc59a32138f453",
+  "python": "3.14.5",
+  "sklearn": "1.9.0",
+  "counts": {
+    "total": 1282355,
+    "empty": 898791,
+    "duplicates": 24156,
+    "short": 103,
+    "excluded": 292,
+    "conflicts": 228,
+    "eligible": 358785
+  },
+  "products": {
+    "Credit reporting, credit repair services, or other personal consumer reports": 92378,
+    "Debt collection": 86710,
+    "Student loan": 21810,
+    "Mortgage": 52987,
+    "Credit card or prepaid card": 21379,
+    "Checking or savings account": 12881,
+    "Money transfer, virtual currency, or money service": 5466,
+    "Vehicle loan or lease": 5745,
+    "Payday loan, title loan, or personal loan": 4421,
+    "Credit card": 18838,
+    "Bank account or service": 14885,
+    "Credit reporting": 31588,
+    "Consumer Loan": 9474,
+    "Prepaid card": 1450,
+    "Payday loan": 1747,
+    "Money transfers": 1497,
+    "Other financial service": 292,
+    "Virtual currency": 16
+  },
+  "groups": {
+    "Dossier de crédit": [
+      "Credit reporting",
+      "Credit reporting, credit repair services, or other personal consumer reports"
+    ],
+    "Recouvrement": [
+      "Debt collection"
+    ],
+    "Prêt immobilier": [
+      "Mortgage"
+    ],
+    "Prêt étudiant": [
+      "Student loan"
+    ],
+    "Carte bancaire": [
+      "Credit card",
+      "Credit card or prepaid card",
+      "Prepaid card"
+    ],
+    "Compte bancaire": [
+      "Bank account or service",
+      "Checking or savings account"
+    ],
+    "Autres prêts": [
+      "Consumer Loan",
+      "Vehicle loan or lease",
+      "Payday loan",
+      "Payday loan, title loan, or personal loan"
+    ],
+    "Transfert et monnaie virtuelle": [
+      "Money transfers",
+      "Virtual currency",
+      "Money transfer, virtual currency, or money service"
+    ]
+  },
+  "seed": 42,
+  "limit": 120000,
+  "train": 84000,
+  "validation": 18000,
+  "test": 18000,
+  "features": 17523,
+  "splits": {
+    "train": {
+      "Prêt immobilier": 12384,
+      "Autres prêts": 4960,
+      "Dossier de crédit": 24339,
+      "Recouvrement": 19502,
+      "Carte bancaire": 9619,
+      "Prêt étudiant": 5086,
+      "Compte bancaire": 6479,
+      "Transfert et monnaie virtuelle": 1631
+    },
+    "validation": {
+      "Autres prêts": 1063,
+      "Recouvrement": 4179,
+      "Prêt étudiant": 1089,
+      "Compte bancaire": 1389,
+      "Dossier de crédit": 5216,
+      "Prêt immobilier": 2653,
+      "Carte bancaire": 2061,
+      "Transfert et monnaie virtuelle": 350
+    },
+    "test": {
+      "Compte bancaire": 1388,
+      "Autres prêts": 1063,
+      "Carte bancaire": 2062,
+      "Dossier de crédit": 5215,
+      "Prêt immobilier": 2654,
+      "Recouvrement": 4179,
+      "Prêt étudiant": 1090,
+      "Transfert et monnaie virtuelle": 349
+    }
+  },
+  "selection": {
+    "Majorité": {
+      "f1_macro": 0.05616815988973122,
+      "accuracy": 0.2897777777777778
+    },
+    "ComplementNB": {
+      "f1_macro": 0.7578920272029976,
+      "accuracy": 0.7992222222222222
+    },
+    "SGD-log": {
+      "f1_macro": 0.8145284321108598,
+      "accuracy": 0.8437777777777777
+    }
+  },
+  "best": "SGD-log",
+  "labels": [
+    "Autres prêts",
+    "Carte bancaire",
+    "Compte bancaire",
+    "Dossier de crédit",
+    "Prêt immobilier",
+    "Prêt étudiant",
+    "Recouvrement",
+    "Transfert et monnaie virtuelle"
+  ],
+  "scores": {
+    "Autres prêts": {
+      "precision": 0.7871345029239766,
+      "recall": 0.6331138287864534,
+      "f1-score": 0.7017726798748697,
+      "support": 1063.0
+    },
+    "Carte bancaire": {
+      "precision": 0.7927927927927928,
+      "recall": 0.8108632395732299,
+      "f1-score": 0.801726204747063,
+      "support": 2062.0
+    },
+    "Compte bancaire": {
+      "precision": 0.8086463501063076,
+      "recall": 0.8220461095100865,
+      "f1-score": 0.8152911754197928,
+      "support": 1388.0
+    },
+    "Dossier de crédit": {
+      "precision": 0.848130393096836,
+      "recall": 0.848130393096836,
+      "f1-score": 0.848130393096836,
+      "support": 5215.0
+    },
+    "Prêt immobilier": {
+      "precision": 0.9075752084088438,
+      "recall": 0.9434815373021854,
+      "f1-score": 0.9251801219286901,
+      "support": 2654.0
+    },
+    "Prêt étudiant": {
+      "precision": 0.9021526418786693,
+      "recall": 0.8458715596330275,
+      "f1-score": 0.8731060606060606,
+      "support": 1090.0
+    },
+    "Recouvrement": {
+      "precision": 0.8172018348623853,
+      "recall": 0.8525963149078727,
+      "f1-score": 0.8345239489401569,
+      "support": 4179.0
+    },
+    "Transfert et monnaie virtuelle": {
+      "precision": 0.8438661710037175,
+      "recall": 0.6504297994269341,
+      "f1-score": 0.7346278317152104,
+      "support": 349.0
+    },
+    "accuracy": 0.8402777777777778,
+    "macro avg": {
+      "precision": 0.8384374868841911,
+      "recall": 0.8008165977795781,
+      "f1-score": 0.8167948020410849,
+      "support": 18000.0
+    },
+    "weighted avg": {
+      "precision": 0.8399172552016393,
+      "recall": 0.8402777777777778,
+      "f1-score": 0.8391523494403876,
+      "support": 18000.0
+    }
+  },
+  "matrix": [
+    [
+      673,
+      34,
+      27,
+      140,
+      37,
+      7,
+      143,
+      2
+    ],
+    [
+      9,
+      1672,
+      101,
+      148,
+      10,
+      0,
+      112,
+      10
+    ],
+    [
+      7,
+      111,
+      1141,
+      33,
+      29,
+      1,
+      38,
+      28
+    ],
+    [
+      75,
+      162,
+      29,
+      4423,
+      95,
+      53,
+      378,
+      0
+    ],
+    [
+      8,
+      5,
+      17,
+      76,
+      2504,
+      3,
+      41,
+      0
+    ],
+    [
+      14,
+      15,
+      2,
+      51,
+      9,
+      922,
+      77,
+      0
+    ],
+    [
+      67,
+      87,
+      22,
+      333,
+      72,
+      33,
+      3563,
+      2
+    ],
+    [
+      2,
+      23,
+      72,
+      11,
+      3,
+      3,
+      8,
+      227
+    ]
+  ],
+  "model_sha256": "c59f63846f98526afd1951d7364e4979876e8a95132047fb3b9660423b1ae924"
+}

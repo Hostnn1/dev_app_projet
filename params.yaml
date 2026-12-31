@@ -1,0 +1,37 @@
+data:
+  seed: 42
+  sample: 120000
+  ratios:
+  - 0.7
+  - 0.15
+  - 0.15
+tfidf:
+  max_features: 90000
+  min_df: 3
+  ngram_range:
+  - 1
+  - 2
+  sublinear_tf: true
+  norm: l2
+  max_df: 1.0
+classifier:
+  C: 2.0
+  solver: lbfgs
+  class_weight: null
+  random_state: 42
+  max_iter: 300
+  tol: 0.0001
+  l1_ratio: 0.0
+rag:
+  enabled: true
+  method: semantic
+  url: http://127.0.0.1:11434
+  llm: qwen2.5:3b
+  encoder: bge-m3:latest
+  timeout: 45
+  embed_timeout: 12
+  temperature: 0
+  top_k: 3
+  lexical: 0.2
+  semantic: 0.6
+  hybrid: 0.45

@@ -1,0 +1,3392 @@
+{
+  "at": "2026-12-30T11:44:48.122651+00:00",
+  "selection_sha256": "a63e4dcc712b47faf6f929f9ebc68bc6e616452ea1140943c3f370936d80b3fc",
+  "config": {
+    "enabled": true,
+    "method": "semantic",
+    "url": "http://127.0.0.1:11434",
+    "llm": "qwen2.5:3b",
+    "encoder": "bge-m3:latest",
+    "timeout": 45,
+    "embed_timeout": 12,
+    "temperature": 0,
+    "top_k": 3,
+    "lexical": 0.2,
+    "semantic": 0.6,
+    "hybrid": 0.45
+  },
+  "fingerprints": {
+    "files": {
+      "knowledge/FAQ.md": "da85153fd091e500bf5fe393b2200e4ea2a9ef7ba0bc38d83508bee7076be20a",
+      "knowledge/CGV.md": "432fef4c5dd97e73052c80e36b93232a25dd8017b091615edbcdc0b59134a15d",
+      "evaluation/validation.json": "d46e7f4658ae00b0c090fc0214e88002a3db66f3ed526d18023afdf2a5670f68",
+      "evaluation/test.json": "0d612e5b037af94b06f6926fb6da8b3020434c93d27a07a1e968a8b7b728e12d",
+      "src/config.py": "bf090e435c57213a1db2a5a5504ed5b8f7be2080b76b99cc5a224cf719019c5d",
+      "src/rag_index.py": "91ad5966122c50fd730819ce867e3d2f528f7aae81eacc4b7802f8dfe338cbc8",
+      "src/retrieval.py": "8f2fd5d5be002433ab22bffc81d54881bcf4c5dc2e6d6abb0595a666c1a6b461",
+      "src/rag.py": "25080491065b418f49652c61b139ed114f8d27c06abb6e8fc1b9cf12dbe0cc8a"
+    },
+    "models": {
+      "qwen2.5:3b": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+      "bge-m3:latest": "7907646426070047a77226ac3e684fbbe8410524f7b4a74d02837e43f2146bab"
+    },
+    "ollama": "0.40.21",
+    "versions": {
+      "numpy": "2.4.6",
+      "scikit-learn": "1.9.0",
+      "httpx": "0.28.1"
+    }
+  },
+  "test": {
+    "lexical": {
+      "metrics": {
+        "hit1": 0.7307692307692307,
+        "hit2": 0.8076923076923077,
+        "hit3": 0.8076923076923077,
+        "recall3": 0.8076923076923077,
+        "rr": 0.804185520361991,
+        "n_pos": 26,
+        "n_neg": 14,
+        "abstention": 0.5,
+        "unjustified": 0.5,
+        "exact": 0.5769230769230769,
+        "objective": 0.5384615384615384,
+        "search_ms": 0.14751559901924338,
+        "threshold": 0.2
+      },
+      "rows": [
+        {
+          "id": "T01",
+          "type": "directe",
+          "truth": [
+            "F12"
+          ],
+          "top3": [
+            "F12",
+            "F4",
+            "V3"
+          ],
+          "score": 0.24160706475116275,
+          "allowed": true,
+          "proposed": [
+            "F12"
+          ],
+          "ms": 0.19629199232440442,
+          "hit1": 1,
+          "hit2": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "rr": 1.0,
+          "returned": [
+            "F12"
+          ]
+        },
+        {
+          "id": "T02",
+          "type": "directe",
+          "truth": [
+            "F13"
+          ],
+          "top3": [
+            "F13",
+            "F3",
+            "F14"
+          ],
+          "score": 0.33504528846760173,
+          "allowed": true,
+          "proposed": [
+            "F13"
+          ],
+          "ms": 0.16733299707993865,
+          "hit1": 1,
+          "hit2": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "rr": 1.0,
+          "returned": [
+            "F13"
+          ]
+        },
+        {
+          "id": "T03",
+          "type": "directe",
+          "truth": [
+            "F20"
+          ],
+          "top3": [
+            "F20",
+            "V9",
+            "F1"
+          ],
+          "score": 0.4858312816774049,
+          "allowed": true,
+          "proposed": [
+            "F20"
+          ],
+          "ms": 0.16283299191854894,
+          "hit1": 1,
+          "hit2": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "rr": 1.0,
+          "returned": [
+            "F20"
+          ]
+        },
+        {
+          "id": "T04",
+          "type": "directe",
+          "truth": [
+            "F22"
+          ],
+          "top3": [
+            "F22",
+            "F1",
+            "V8"
+          ],
+          "score": 0.5196188002894562,
+          "allowed": true,
+          "proposed": [
+            "F22"
+          ],
+          "ms": 0.15079100558068603,
+          "hit1": 1,
+          "hit2": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "rr": 1.0,
+          "returned": [
+            "F22"
+          ]
+        },
+        {
+          "id": "T05",
+          "type": "directe",
+          "truth": [
+            "V6"
+          ],
+          "top3": [
+            "V6",
+            "V1",
+            "V10"
+          ],
+          "score": 0.5154850875310832,
+          "allowed": true,
+          "proposed": [
+            "V6"
+          ],
+          "ms": 0.15054200775921345,
+          "hit1": 1,
+          "hit2": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "rr": 1.0,
+          "returned": [
+            "V6"
+          ]
+        },
+        {
+          "id": "T06",
+          "type": "directe",
+          "truth": [
+            "V13"
+          ],
+          "top3": [
+            "V1",
+            "V13",
+            "V10"
+          ],
+          "score": 0.37233579366451447,
+          "allowed": true,
+          "proposed": [
+            "V1"
+          ],
+          "ms": 0.1452089927624911,
+          "hit1": 0,
+          "hit2": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "rr": 0.5,
+          "returned": [
+            "V1"
+          ]
+        },
+        {
+          "id": "T07",
+          "type": "directe",
+          "truth": [
+            "V14"
+          ],
+          "top3": [
+            "V14",
+            "V4",
+            "F1"
+          ],
+          "score": 0.46144731147095774,
+          "allowed": true,
+          "proposed": [
+            "V14"
+          ],
+          "ms": 0.1488330017309636,
+          "hit1": 1,
+          "hit2": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "rr": 1.0,
+          "returned": [
+            "V14"
+          ]
+        },
+        {
+          "id": "T08",
+          "type": "reformulation",
+          "truth": [
+            "V12"
+          ],
+          "top3": [
+            "V12",
+            "F4",
+            "V3"
+          ],
+          "score": 0.2994083346834618,
+          "allowed": true,
+          "proposed": [
+            "V12"
+          ],
+          "ms": 0.15158399764914066,
+          "hit1": 1,
+          "hit2": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "rr": 1.0,
+          "returned": [
+            "V12"
+          ]
+        },
+        {
+          "id": "T09",
+          "type": "reformulation",
+          "truth": [
+            "F7"
+          ],
+          "top3": [
+            "F7",
+            "F5",
+            "F8"
+          ],
+          "score": 0.30156358984288856,
+          "allowed": true,
+          "proposed": [
+            "F7"
+          ],
+          "ms": 0.15241600340232253,
+          "hit1": 1,
+          "hit2": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "rr": 1.0,
+          "returned": [
+            "F7"
+          ]
+        },
+        {
+          "id": "T10",
+          "type": "reformulation",
+          "truth": [
+            "F21"
+          ],
+          "top3": [
+            "F21",
+            "F2",
+            "V12"
+          ],
+          "score": 0.34590719825461297,
+          "allowed": true,
+          "proposed": [
+            "F21"
+          ],
+          "ms": 0.14716699661221355,
+          "hit1": 1,
+          "hit2": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "rr": 1.0,
+          "returned": [
+            "F21"
+          ]
+        },
+        {
+          "id": "T11",
+          "type": "reformulation",
+          "truth": [
+            "V11"
+          ],
+          "top3": [
+            "F18",
+            "V9",
+            "V5"
+          ],
+          "score": 0.21403657247703634,
+          "allowed": true,
+          "proposed": [
+            "F18"
+          ],
+          "ms": 0.1477920013712719,
+          "hit1": 0,
+          "hit2": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "rr": 0.25,
+          "returned": [
+            "F18"
+          ]
+        },
+        {
+          "id": "T12",
+          "type": "reformulation",
+          "truth": [
+            "V10"
+          ],
+          "top3": [
+            "F11",
+            "V10",
+            "V2"
+          ],
+          "score": 0.2665707998488112,
+          "allowed": true,
+          "proposed": [
+            "F11"
+          ],
+          "ms": 0.15350000467151403,
+          "hit1": 0,
+          "hit2": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "rr": 0.5,
+          "returned": [
+            "F11"
+          ]
+        },
+        {
+          "id": "T13",
+          "type": "reformulation",
+          "truth": [
+            "F15"
+          ],
+          "top3": [
+            "F15",
+            "F1",
+            "F14"
+          ],
+          "score": 0.4248978889915668,
+          "allowed": true,
+          "proposed": [
+            "F15"
+          ],
+          "ms": 0.1466249959776178,
+          "hit1": 1,
+          "hit2": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "rr": 1.0,
+          "returned": [
+            "F15"
+          ]
+        },
+        {
+          "id": "T14",
+          "type": "synonyme",
+          "truth": [
+            "F14"
+          ],
+          "top3": [
+            "V1",
+            "V10",
+            "F20"
+          ],
+          "score": 0.173288738351077,
+          "allowed": true,
+          "proposed": [
+            "V1"
+          ],
+          "ms": 0.1437499886378646,
+          "hit1": 0,
+          "hit2": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "rr": 0.1,
+          "returned": []
+        },
+        {
+          "id": "T15",
+          "type": "synonyme",
+          "truth": [
+            "F22"
+          ],
+          "top3": [
+            "F1",
+            "V8",
+            "F2"
+          ],
+          "score": 0.23226427087868895,
+          "allowed": false,
+          "proposed": [
+            "F1"
+          ],
+          "ms": 0.14350000128615648,
+          "hit1": 0,
+          "hit2": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "rr": 0.25,
+          "returned": []
+        },
+        {
+          "id": "T16",
+          "type": "synonyme",
+          "truth": [
+            "V1"
+          ],
+          "top3": [
+            "V1",
+            "V13",
+            "V2"
+          ],
+          "score": 0.382953411067413,
+          "allowed": true,
+          "proposed": [
+            "V1"
+          ],
+          "ms": 0.13933300215285271,
+          "hit1": 1,
+          "hit2": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "rr": 1.0,
+          "returned": [
+            "V1"
+          ]
+        },
+        {
+          "id": "T17",
+          "type": "synonyme",
+          "truth": [
+            "F17"
+          ],
+          "top3": [
+            "F1",
+            "F2",
+            "F3"
+          ],
+          "score": 0.0,
+          "allowed": true,
+          "proposed": [
+            "F1"
+          ],
+          "ms": 0.14554100926034153,
+          "hit1": 0,
+          "hit2": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "rr": 0.058823529411764705,
+          "returned": []
+        },
+        {
+          "id": "T18",
+          "type": "synonyme",
+          "truth": [
+            "F18"
+          ],
+          "top3": [
+            "F2",
+            "F21",
+            "V8"
+          ],
+          "score": 0.41935807843726775,
+          "allowed": true,
+          "proposed": [
+            "F2"
+          ],
+          "ms": 0.1510419970145449,
+          "hit1": 0,
+          "hit2": 0,
+          "hit3": 0,
+          "recall3": 0.0,
+          "rr": 0.25,
+          "returned": [
+            "F2"
+          ]
+        },
+        {
+          "id": "T19",
+          "type": "faute",
+          "truth": [
+            "F12"
+          ],
+          "top3": [
+            "F12",
+            "F2",
+            "F1"
+          ],
+          "score": 0.18755279646928655,
+          "allowed": true,
+          "proposed": [
+            "F12"
+          ],
+          "ms": 0.1397500018356368,
+          "hit1": 1,
+          "hit2": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "rr": 1.0,
+          "returned": []
+        },
+        {
+          "id": "T20",
+          "type": "faute",
+          "truth": [
+            "F16"
+          ],
+          "top3": [
+            "F16",
+            "F7",
+            "F1"
+          ],
+          "score": 0.6116906794532642,
+          "allowed": true,
+          "proposed": [
+            "F16"
+          ],
+          "ms": 0.14366600953508168,
+          "hit1": 1,
+          "hit2": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "rr": 1.0,
+          "returned": [
+            "F16"
+          ]
+        },
+        {
+          "id": "T21",
+          "type": "faute",
+          "truth": [
+            "F20"
+          ],
+          "top3": [
+            "F20",
+            "F1",
+            "F2"
+          ],
+          "score": 0.15851892159059783,
+          "allowed": true,
+          "proposed": [
+            "F20"
+          ],
+          "ms": 0.13904199295211583,
+          "hit1": 1,
+          "hit2": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "rr": 1.0,
+          "returned": []
+        },
+        {
+          "id": "T22",
+          "type": "faute",
+          "truth": [
+            "F15"
+          ],
+          "top3": [
+            "F15",
+            "F14",
+            "F8"
+          ],
+          "score": 0.2863888850211143,
+          "allowed": true,
+          "proposed": [
+            "F15"
+          ],
+          "ms": 0.14041599933989346,
+          "hit1": 1,
+          "hit2": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "rr": 1.0,
+          "returned": [
+            "F15"
+          ]
+        },
+        {
+          "id": "T23",
+          "type": "multiple",
+          "truth": [
+            "F18",
+            "V5"
+          ],
+          "top3": [
+            "F18",
+            "F1",
+            "V5"
+          ],
+          "score": 0.2703286891067815,
+          "allowed": true,
+          "proposed": [
+            "F18"
+          ],
+          "ms": 0.16179199155885726,
+          "hit1": 1,
+          "hit2": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "rr": 1.0,
+          "returned": [
+            "F18"
+          ]
+        },
+        {
+          "id": "T24",
+          "type": "multiple",
+          "truth": [
+            "F21",
+            "V3"
+          ],
+          "top3": [
+            "F21",
+            "V3",
+            "F2"
+          ],
+          "score": 0.3494806957715359,
+          "allowed": true,
+          "proposed": [
+            "F21",
+            "V3"
+          ],
+          "ms": 0.17145799938589334,
+          "hit1": 1,
+          "hit2": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "rr": 1.0,
+          "returned": [
+            "F21",
+            "V3"
+          ]
+        },
+        {
+          "id": "T25",
+          "type": "multiple",
+          "truth": [
+            "V11",
+            "V9"
+          ],
+          "top3": [
+            "V11",
+            "V9",
+            "F18"
+          ],
+          "score": 0.18966840668321236,
+          "allowed": true,
+          "proposed": [
+            "V11",
+            "V9"
+          ],
+          "ms": 0.15950000670272857,
+          "hit1": 1,
+          "hit2": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "rr": 1.0,
+          "returned": []
+        },
+        {
+          "id": "T26",
+          "type": "multiple",
+          "truth": [
+            "V2",
+            "V10"
+          ],
+          "top3": [
+            "V2",
+            "V10",
+            "F14"
+          ],
+          "score": 0.35461645310179707,
+          "allowed": true,
+          "proposed": [
+            "V2",
+            "V10"
+          ],
+          "ms": 0.1595840003574267,
+          "hit1": 1,
+          "hit2": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "rr": 1.0,
+          "returned": [
+            "V2",
+            "V10"
+          ]
+        },
+        {
+          "id": "T27",
+          "type": "ambiguë",
+          "truth": [],
+          "top3": [
+            "V3",
+            "F21",
+            "V7"
+          ],
+          "score": 0.3325224700050435,
+          "allowed": true,
+          "proposed": [
+            "V3"
+          ],
+          "ms": 0.14154099335428327,
+          "returned": [
+            "V3"
+          ]
+        },
+        {
+          "id": "T28",
+          "type": "ambiguë",
+          "truth": [],
+          "top3": [
+            "F15",
+            "F14",
+            "V10"
+          ],
+          "score": 0.21560868200681796,
+          "allowed": false,
+          "proposed": [
+            "F15"
+          ],
+          "ms": 0.13741699513047934,
+          "returned": []
+        },
+        {
+          "id": "T29",
+          "type": "ambiguë",
+          "truth": [],
+          "top3": [
+            "F1",
+            "F2",
+            "F3"
+          ],
+          "score": 0.0,
+          "allowed": false,
+          "proposed": [
+            "F1"
+          ],
+          "ms": 0.13524999667424709,
+          "returned": []
+        },
+        {
+          "id": "T30",
+          "type": "ambiguë",
+          "truth": [],
+          "top3": [
+            "F8",
+            "F3",
+            "F1"
+          ],
+          "score": 0.29573537248631715,
+          "allowed": true,
+          "proposed": [
+            "F8"
+          ],
+          "ms": 0.14054198982194066,
+          "returned": [
+            "F8"
+          ]
+        },
+        {
+          "id": "T31",
+          "type": "absente",
+          "truth": [],
+          "top3": [
+            "F4",
+            "V5",
+            "F1"
+          ],
+          "score": 0.3282563405697492,
+          "allowed": true,
+          "proposed": [
+            "F4"
+          ],
+          "ms": 0.14512499910779297,
+          "returned": [
+            "F4"
+          ]
+        },
+        {
+          "id": "T32",
+          "type": "absente",
+          "truth": [],
+          "top3": [
+            "V9",
+            "F12",
+            "F11"
+          ],
+          "score": 0.12852024124508493,
+          "allowed": true,
+          "proposed": [
+            "V9"
+          ],
+          "ms": 0.1382080081384629,
+          "returned": []
+        },
+        {
+          "id": "T33",
+          "type": "absente",
+          "truth": [],
+          "top3": [
+            "F22",
+            "F1",
+            "F2"
+          ],
+          "score": 0.1565459297517659,
+          "allowed": true,
+          "proposed": [
+            "F22"
+          ],
+          "ms": 0.13958300405647606,
+          "returned": []
+        },
+        {
+          "id": "T34",
+          "type": "absente",
+          "truth": [],
+          "top3": [
+            "V1",
+            "V2",
+            "V10"
+          ],
+          "score": 0.43220408816298905,
+          "allowed": true,
+          "proposed": [
+            "V1"
+          ],
+          "ms": 0.1365000061923638,
+          "returned": [
+            "V1"
+          ]
+        },
+        {
+          "id": "T35",
+          "type": "absente",
+          "truth": [],
+          "top3": [
+            "F12",
+            "F3",
+            "F14"
+          ],
+          "score": 0.20916419838124423,
+          "allowed": true,
+          "proposed": [
+            "F12"
+          ],
+          "ms": 0.1420419866917655,
+          "returned": [
+            "F12"
+          ]
+        },
+        {
+          "id": "T36",
+          "type": "absente",
+          "truth": [],
+          "top3": [
+            "V1",
+            "V13",
+            "F13"
+          ],
+          "score": 0.2051841485003401,
+          "allowed": true,
+          "proposed": [
+            "V1"
+          ],
+          "ms": 0.14037499204277992,
+          "returned": [
+            "V1"
+          ]
+        },
+        {
+          "id": "T37",
+          "type": "hors_sujet",
+          "truth": [],
+          "top3": [
+            "V11",
+            "F1",
+            "F2"
+          ],
+          "score": 0.14799619065240022,
+          "allowed": true,
+          "proposed": [
+            "V11"
+          ],
+          "ms": 0.13787500211037695,
+          "returned": []
+        },
+        {
+          "id": "T38",
+          "type": "hors_sujet",
+          "truth": [],
+          "top3": [
+            "F11",
+            "V6",
+            "F1"
+          ],
+          "score": 0.2349745980248646,
+          "allowed": true,
+          "proposed": [
+            "F11"
+          ],
+          "ms": 0.13520799984689802,
+          "returned": [
+            "F11"
+          ]
+        },
+        {
+          "id": "T39",
+          "type": "hors_sujet",
+          "truth": [],
+          "top3": [
+            "F1",
+            "F2",
+            "F3"
+          ],
+          "score": 0.0,
+          "allowed": true,
+          "proposed": [
+            "F1"
+          ],
+          "ms": 0.1360000023851171,
+          "returned": []
+        },
+        {
+          "id": "T40",
+          "type": "hors_sujet",
+          "truth": [],
+          "top3": [
+            "V12",
+            "V3",
+            "F17"
+          ],
+          "score": 0.12829934385068523,
+          "allowed": false,
+          "proposed": [
+            "V12"
+          ],
+          "ms": 0.13566699635703117,
+          "returned": []
+        }
+      ]
+    },
+    "semantic": {
+      "metrics": {
+        "hit1": 0.9615384615384616,
+        "hit2": 1,
+        "hit3": 1,
+        "recall3": 1.0,
+        "rr": 0.9807692307692307,
+        "n_pos": 26,
+        "n_neg": 14,
+        "abstention": 0.7857142857142857,
+        "unjustified": 0.2142857142857143,
+        "exact": 0.8461538461538461,
+        "objective": 0.8159340659340659,
+        "search_ms": 37.2231386245403,
+        "threshold": 0.6
+      },
+      "rows": [
+        {
+          "id": "T01",
+          "type": "directe",
+          "truth": [
+            "F12"
+          ],
+          "top3": [
+            "F12",
+            "F5",
+            "F2"
+          ],
+          "score": 0.6773358583450317,
+          "allowed": true,
+          "proposed": [
+            "F12"
+          ],
+          "ms": 29.20104199438356,
+          "hit1": 1,
+          "hit2": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "rr": 1.0,
+          "returned": [
+            "F12"
+          ]
+        },
+        {
+          "id": "T02",
+          "type": "directe",
+          "truth": [
+            "F13"
+          ],
+          "top3": [
+            "F13",
+            "F8",
+            "F3"
+          ],
+          "score": 0.7711473703384399,
+          "allowed": true,
+          "proposed": [
+            "F13"
+          ],
+          "ms": 32.61174999352079,
+          "hit1": 1,
+          "hit2": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "rr": 1.0,
+          "returned": [
+            "F13"
+          ]
+        },
+        {
+          "id": "T03",
+          "type": "directe",
+          "truth": [
+            "F20"
+          ],
+          "top3": [
+            "F2",
+            "F20",
+            "F1"
+          ],
+          "score": 0.6472480893135071,
+          "allowed": true,
+          "proposed": [
+            "F2"
+          ],
+          "ms": 30.63320799265057,
+          "hit1": 0,
+          "hit2": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "rr": 0.5,
+          "returned": [
+            "F2"
+          ]
+        },
+        {
+          "id": "T04",
+          "type": "directe",
+          "truth": [
+            "F22"
+          ],
+          "top3": [
+            "F22",
+            "F1",
+            "F2"
+          ],
+          "score": 0.727428674697876,
+          "allowed": true,
+          "proposed": [
+            "F22"
+          ],
+          "ms": 31.940584012772888,
+          "hit1": 1,
+          "hit2": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "rr": 1.0,
+          "returned": [
+            "F22"
+          ]
+        },
+        {
+          "id": "T05",
+          "type": "directe",
+          "truth": [
+            "V6"
+          ],
+          "top3": [
+            "V6",
+            "V1",
+            "V10"
+          ],
+          "score": 0.7032718658447266,
+          "allowed": true,
+          "proposed": [
+            "V6"
+          ],
+          "ms": 32.34900000097696,
+          "hit1": 1,
+          "hit2": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "rr": 1.0,
+          "returned": [
+            "V6"
+          ]
+        },
+        {
+          "id": "T06",
+          "type": "directe",
+          "truth": [
+            "V13"
+          ],
+          "top3": [
+            "V13",
+            "V6",
+            "V1"
+          ],
+          "score": 0.6930570602416992,
+          "allowed": true,
+          "proposed": [
+            "V13"
+          ],
+          "ms": 33.398791987565346,
+          "hit1": 1,
+          "hit2": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "rr": 1.0,
+          "returned": [
+            "V13"
+          ]
+        },
+        {
+          "id": "T07",
+          "type": "directe",
+          "truth": [
+            "V14"
+          ],
+          "top3": [
+            "V14",
+            "F1",
+            "V4"
+          ],
+          "score": 0.7443125247955322,
+          "allowed": true,
+          "proposed": [
+            "V14"
+          ],
+          "ms": 35.951208003098145,
+          "hit1": 1,
+          "hit2": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "rr": 1.0,
+          "returned": [
+            "V14"
+          ]
+        },
+        {
+          "id": "T08",
+          "type": "reformulation",
+          "truth": [
+            "V12"
+          ],
+          "top3": [
+            "V12",
+            "V3",
+            "F21"
+          ],
+          "score": 0.7503693103790283,
+          "allowed": true,
+          "proposed": [
+            "V12"
+          ],
+          "ms": 39.585708000231534,
+          "hit1": 1,
+          "hit2": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "rr": 1.0,
+          "returned": [
+            "V12"
+          ]
+        },
+        {
+          "id": "T09",
+          "type": "reformulation",
+          "truth": [
+            "F7"
+          ],
+          "top3": [
+            "F7",
+            "F15",
+            "F8"
+          ],
+          "score": 0.6901599168777466,
+          "allowed": true,
+          "proposed": [
+            "F7"
+          ],
+          "ms": 40.08670800249092,
+          "hit1": 1,
+          "hit2": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "rr": 1.0,
+          "returned": [
+            "F7"
+          ]
+        },
+        {
+          "id": "T10",
+          "type": "reformulation",
+          "truth": [
+            "F21"
+          ],
+          "top3": [
+            "F21",
+            "V12",
+            "F2"
+          ],
+          "score": 0.662333607673645,
+          "allowed": true,
+          "proposed": [
+            "F21"
+          ],
+          "ms": 39.60749998805113,
+          "hit1": 1,
+          "hit2": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "rr": 1.0,
+          "returned": [
+            "F21"
+          ]
+        },
+        {
+          "id": "T11",
+          "type": "reformulation",
+          "truth": [
+            "V11"
+          ],
+          "top3": [
+            "V11",
+            "V5",
+            "F18"
+          ],
+          "score": 0.6706383228302002,
+          "allowed": true,
+          "proposed": [
+            "V11"
+          ],
+          "ms": 38.731791995815,
+          "hit1": 1,
+          "hit2": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "rr": 1.0,
+          "returned": [
+            "V11"
+          ]
+        },
+        {
+          "id": "T12",
+          "type": "reformulation",
+          "truth": [
+            "V10"
+          ],
+          "top3": [
+            "V10",
+            "F22",
+            "V2"
+          ],
+          "score": 0.7320892214775085,
+          "allowed": true,
+          "proposed": [
+            "V10"
+          ],
+          "ms": 38.74279199226294,
+          "hit1": 1,
+          "hit2": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "rr": 1.0,
+          "returned": [
+            "V10"
+          ]
+        },
+        {
+          "id": "T13",
+          "type": "reformulation",
+          "truth": [
+            "F15"
+          ],
+          "top3": [
+            "F15",
+            "F10",
+            "F6"
+          ],
+          "score": 0.6856292486190796,
+          "allowed": true,
+          "proposed": [
+            "F15"
+          ],
+          "ms": 43.5319590033032,
+          "hit1": 1,
+          "hit2": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "rr": 1.0,
+          "returned": [
+            "F15"
+          ]
+        },
+        {
+          "id": "T14",
+          "type": "synonyme",
+          "truth": [
+            "F14"
+          ],
+          "top3": [
+            "F14",
+            "F1",
+            "V2"
+          ],
+          "score": 0.6166011095046997,
+          "allowed": true,
+          "proposed": [
+            "F14"
+          ],
+          "ms": 35.53808300057426,
+          "hit1": 1,
+          "hit2": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "rr": 1.0,
+          "returned": [
+            "F14"
+          ]
+        },
+        {
+          "id": "T15",
+          "type": "synonyme",
+          "truth": [
+            "F22"
+          ],
+          "top3": [
+            "F22",
+            "V12",
+            "V2"
+          ],
+          "score": 0.6114317178726196,
+          "allowed": false,
+          "proposed": [
+            "F22"
+          ],
+          "ms": 35.534584007109515,
+          "hit1": 1,
+          "hit2": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "rr": 1.0,
+          "returned": []
+        },
+        {
+          "id": "T16",
+          "type": "synonyme",
+          "truth": [
+            "V1"
+          ],
+          "top3": [
+            "V1",
+            "V8",
+            "V2"
+          ],
+          "score": 0.5438836812973022,
+          "allowed": true,
+          "proposed": [
+            "V1"
+          ],
+          "ms": 34.37791699252557,
+          "hit1": 1,
+          "hit2": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "rr": 1.0,
+          "returned": []
+        },
+        {
+          "id": "T17",
+          "type": "synonyme",
+          "truth": [
+            "F17"
+          ],
+          "top3": [
+            "F17",
+            "F8",
+            "F6"
+          ],
+          "score": 0.5477233529090881,
+          "allowed": true,
+          "proposed": [
+            "F17"
+          ],
+          "ms": 36.43220799858682,
+          "hit1": 1,
+          "hit2": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "rr": 1.0,
+          "returned": []
+        },
+        {
+          "id": "T18",
+          "type": "synonyme",
+          "truth": [
+            "F18"
+          ],
+          "top3": [
+            "F18",
+            "V5",
+            "F22"
+          ],
+          "score": 0.6474273800849915,
+          "allowed": true,
+          "proposed": [
+            "F18"
+          ],
+          "ms": 33.35075000359211,
+          "hit1": 1,
+          "hit2": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "rr": 1.0,
+          "returned": [
+            "F18"
+          ]
+        },
+        {
+          "id": "T19",
+          "type": "faute",
+          "truth": [
+            "F12"
+          ],
+          "top3": [
+            "F12",
+            "F2",
+            "F5"
+          ],
+          "score": 0.7262750267982483,
+          "allowed": true,
+          "proposed": [
+            "F12"
+          ],
+          "ms": 33.74437500315253,
+          "hit1": 1,
+          "hit2": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "rr": 1.0,
+          "returned": [
+            "F12"
+          ]
+        },
+        {
+          "id": "T20",
+          "type": "faute",
+          "truth": [
+            "F16"
+          ],
+          "top3": [
+            "F16",
+            "F7",
+            "F5"
+          ],
+          "score": 0.6406500339508057,
+          "allowed": true,
+          "proposed": [
+            "F16"
+          ],
+          "ms": 37.54237499379087,
+          "hit1": 1,
+          "hit2": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "rr": 1.0,
+          "returned": [
+            "F16"
+          ]
+        },
+        {
+          "id": "T21",
+          "type": "faute",
+          "truth": [
+            "F20"
+          ],
+          "top3": [
+            "F20",
+            "F2",
+            "F6"
+          ],
+          "score": 0.675750732421875,
+          "allowed": true,
+          "proposed": [
+            "F20"
+          ],
+          "ms": 33.39008400507737,
+          "hit1": 1,
+          "hit2": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "rr": 1.0,
+          "returned": [
+            "F20"
+          ]
+        },
+        {
+          "id": "T22",
+          "type": "faute",
+          "truth": [
+            "F15"
+          ],
+          "top3": [
+            "F15",
+            "F8",
+            "F7"
+          ],
+          "score": 0.6597073674201965,
+          "allowed": true,
+          "proposed": [
+            "F15"
+          ],
+          "ms": 34.22683400276583,
+          "hit1": 1,
+          "hit2": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "rr": 1.0,
+          "returned": [
+            "F15"
+          ]
+        },
+        {
+          "id": "T23",
+          "type": "multiple",
+          "truth": [
+            "F18",
+            "V5"
+          ],
+          "top3": [
+            "F18",
+            "V5",
+            "F1"
+          ],
+          "score": 0.6531908512115479,
+          "allowed": true,
+          "proposed": [
+            "F18",
+            "V5"
+          ],
+          "ms": 45.153458006097935,
+          "hit1": 1,
+          "hit2": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "rr": 1.0,
+          "returned": [
+            "F18",
+            "V5"
+          ]
+        },
+        {
+          "id": "T24",
+          "type": "multiple",
+          "truth": [
+            "F21",
+            "V3"
+          ],
+          "top3": [
+            "F21",
+            "V3",
+            "F2"
+          ],
+          "score": 0.6461358666419983,
+          "allowed": true,
+          "proposed": [
+            "F21",
+            "V3"
+          ],
+          "ms": 50.9024170023622,
+          "hit1": 1,
+          "hit2": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "rr": 1.0,
+          "returned": [
+            "F21",
+            "V3"
+          ]
+        },
+        {
+          "id": "T25",
+          "type": "multiple",
+          "truth": [
+            "V11",
+            "V9"
+          ],
+          "top3": [
+            "V11",
+            "V9",
+            "V5"
+          ],
+          "score": 0.6638798117637634,
+          "allowed": true,
+          "proposed": [
+            "V11",
+            "V9"
+          ],
+          "ms": 54.67820800549816,
+          "hit1": 1,
+          "hit2": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "rr": 1.0,
+          "returned": [
+            "V11",
+            "V9"
+          ]
+        },
+        {
+          "id": "T26",
+          "type": "multiple",
+          "truth": [
+            "V2",
+            "V10"
+          ],
+          "top3": [
+            "V2",
+            "V10",
+            "V13"
+          ],
+          "score": 0.6454741954803467,
+          "allowed": true,
+          "proposed": [
+            "V2",
+            "V10"
+          ],
+          "ms": 48.781417004647665,
+          "hit1": 1,
+          "hit2": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "rr": 1.0,
+          "returned": [
+            "V2",
+            "V10"
+          ]
+        },
+        {
+          "id": "T27",
+          "type": "ambiguë",
+          "truth": [],
+          "top3": [
+            "V5",
+            "F8",
+            "F15"
+          ],
+          "score": 0.6066058874130249,
+          "allowed": true,
+          "proposed": [
+            "V5"
+          ],
+          "ms": 36.15658300986979,
+          "returned": [
+            "V5"
+          ]
+        },
+        {
+          "id": "T28",
+          "type": "ambiguë",
+          "truth": [],
+          "top3": [
+            "F14",
+            "F5",
+            "F15"
+          ],
+          "score": 0.6095410585403442,
+          "allowed": false,
+          "proposed": [
+            "F14"
+          ],
+          "ms": 34.87741599383298,
+          "returned": []
+        },
+        {
+          "id": "T29",
+          "type": "ambiguë",
+          "truth": [],
+          "top3": [
+            "V1",
+            "F10",
+            "V13"
+          ],
+          "score": 0.6182831525802612,
+          "allowed": false,
+          "proposed": [
+            "V1"
+          ],
+          "ms": 36.88887500902638,
+          "returned": []
+        },
+        {
+          "id": "T30",
+          "type": "ambiguë",
+          "truth": [],
+          "top3": [
+            "F2",
+            "V5",
+            "F8"
+          ],
+          "score": 0.5156988501548767,
+          "allowed": true,
+          "proposed": [
+            "F2"
+          ],
+          "ms": 36.24037500412669,
+          "returned": []
+        },
+        {
+          "id": "T31",
+          "type": "absente",
+          "truth": [],
+          "top3": [
+            "F4",
+            "V5",
+            "V13"
+          ],
+          "score": 0.5826075077056885,
+          "allowed": true,
+          "proposed": [
+            "F4"
+          ],
+          "ms": 36.411374996532686,
+          "returned": []
+        },
+        {
+          "id": "T32",
+          "type": "absente",
+          "truth": [],
+          "top3": [
+            "V4",
+            "F11",
+            "F5"
+          ],
+          "score": 0.6250148415565491,
+          "allowed": true,
+          "proposed": [
+            "V4"
+          ],
+          "ms": 36.509917001239955,
+          "returned": [
+            "V4"
+          ]
+        },
+        {
+          "id": "T33",
+          "type": "absente",
+          "truth": [],
+          "top3": [
+            "F22",
+            "V3",
+            "V7"
+          ],
+          "score": 0.43105074763298035,
+          "allowed": true,
+          "proposed": [
+            "F22"
+          ],
+          "ms": 35.04637499281671,
+          "returned": []
+        },
+        {
+          "id": "T34",
+          "type": "absente",
+          "truth": [],
+          "top3": [
+            "V1",
+            "V2",
+            "V6"
+          ],
+          "score": 0.6346379518508911,
+          "allowed": true,
+          "proposed": [
+            "V1"
+          ],
+          "ms": 36.3230829971144,
+          "returned": [
+            "V1"
+          ]
+        },
+        {
+          "id": "T35",
+          "type": "absente",
+          "truth": [],
+          "top3": [
+            "F19",
+            "F14",
+            "F12"
+          ],
+          "score": 0.5590842366218567,
+          "allowed": true,
+          "proposed": [
+            "F19"
+          ],
+          "ms": 36.13991699239705,
+          "returned": []
+        },
+        {
+          "id": "T36",
+          "type": "absente",
+          "truth": [],
+          "top3": [
+            "V1",
+            "F8",
+            "F3"
+          ],
+          "score": 0.5367794632911682,
+          "allowed": true,
+          "proposed": [
+            "V1"
+          ],
+          "ms": 40.87008399073966,
+          "returned": []
+        },
+        {
+          "id": "T37",
+          "type": "hors_sujet",
+          "truth": [],
+          "top3": [
+            "F1",
+            "F11",
+            "V4"
+          ],
+          "score": 0.4039417803287506,
+          "allowed": true,
+          "proposed": [
+            "F1"
+          ],
+          "ms": 39.82725000241771,
+          "returned": []
+        },
+        {
+          "id": "T38",
+          "type": "hors_sujet",
+          "truth": [],
+          "top3": [
+            "V1",
+            "V6",
+            "V13"
+          ],
+          "score": 0.36270275712013245,
+          "allowed": true,
+          "proposed": [
+            "V1"
+          ],
+          "ms": 33.842000004369766,
+          "returned": []
+        },
+        {
+          "id": "T39",
+          "type": "hors_sujet",
+          "truth": [],
+          "top3": [
+            "V13",
+            "F6",
+            "F21"
+          ],
+          "score": 0.33962661027908325,
+          "allowed": true,
+          "proposed": [
+            "V13"
+          ],
+          "ms": 32.816959006595425,
+          "returned": []
+        },
+        {
+          "id": "T40",
+          "type": "hors_sujet",
+          "truth": [],
+          "top3": [
+            "F21",
+            "V3",
+            "V12"
+          ],
+          "score": 0.5844449996948242,
+          "allowed": false,
+          "proposed": [
+            "F21"
+          ],
+          "ms": 36.95058298762888,
+          "returned": []
+        }
+      ]
+    },
+    "hybrid": {
+      "metrics": {
+        "hit1": 1,
+        "hit2": 1,
+        "hit3": 1,
+        "recall3": 1.0,
+        "rr": 1.0,
+        "n_pos": 26,
+        "n_neg": 14,
+        "abstention": 0.7857142857142857,
+        "unjustified": 0.2142857142857143,
+        "exact": 0.9230769230769231,
+        "objective": 0.8543956043956045,
+        "search_ms": 38.154843700976926,
+        "threshold": 0.45
+      },
+      "rows": [
+        {
+          "id": "T01",
+          "type": "directe",
+          "truth": [
+            "F12"
+          ],
+          "top3": [
+            "F12",
+            "F5",
+            "F2"
+          ],
+          "score": 0.5466172202668711,
+          "allowed": true,
+          "proposed": [
+            "F12"
+          ],
+          "ms": 32.80212500249036,
+          "hit1": 1,
+          "hit2": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "rr": 1.0,
+          "returned": [
+            "F12"
+          ]
+        },
+        {
+          "id": "T02",
+          "type": "directe",
+          "truth": [
+            "F13"
+          ],
+          "top3": [
+            "F13",
+            "F3",
+            "F8"
+          ],
+          "score": 0.6403167338562595,
+          "allowed": true,
+          "proposed": [
+            "F13"
+          ],
+          "ms": 32.496749990968965,
+          "hit1": 1,
+          "hit2": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "rr": 1.0,
+          "returned": [
+            "F13"
+          ]
+        },
+        {
+          "id": "T03",
+          "type": "directe",
+          "truth": [
+            "F20"
+          ],
+          "top3": [
+            "F20",
+            "F2",
+            "F1"
+          ],
+          "score": 0.595959568362093,
+          "allowed": true,
+          "proposed": [
+            "F20"
+          ],
+          "ms": 33.95091599668376,
+          "hit1": 1,
+          "hit2": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "rr": 1.0,
+          "returned": [
+            "F20"
+          ]
+        },
+        {
+          "id": "T04",
+          "type": "directe",
+          "truth": [
+            "F22"
+          ],
+          "top3": [
+            "F22",
+            "F1",
+            "F2"
+          ],
+          "score": 0.6650856766125631,
+          "allowed": true,
+          "proposed": [
+            "F22"
+          ],
+          "ms": 33.61229199799709,
+          "hit1": 1,
+          "hit2": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "rr": 1.0,
+          "returned": [
+            "F22"
+          ]
+        },
+        {
+          "id": "T05",
+          "type": "directe",
+          "truth": [
+            "V6"
+          ],
+          "top3": [
+            "V6",
+            "V1",
+            "V10"
+          ],
+          "score": 0.6469358144692401,
+          "allowed": true,
+          "proposed": [
+            "V6"
+          ],
+          "ms": 32.747250006650575,
+          "hit1": 1,
+          "hit2": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "rr": 1.0,
+          "returned": [
+            "V6"
+          ]
+        },
+        {
+          "id": "T06",
+          "type": "directe",
+          "truth": [
+            "V13"
+          ],
+          "top3": [
+            "V13",
+            "V1",
+            "V6"
+          ],
+          "score": 0.5763528604704201,
+          "allowed": true,
+          "proposed": [
+            "V13"
+          ],
+          "ms": 37.6390420133248,
+          "hit1": 1,
+          "hit2": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "rr": 1.0,
+          "returned": [
+            "V13"
+          ]
+        },
+        {
+          "id": "T07",
+          "type": "directe",
+          "truth": [
+            "V14"
+          ],
+          "top3": [
+            "V14",
+            "F1",
+            "V4"
+          ],
+          "score": 0.659452936956302,
+          "allowed": true,
+          "proposed": [
+            "V14"
+          ],
+          "ms": 39.136457999120466,
+          "hit1": 1,
+          "hit2": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "rr": 1.0,
+          "returned": [
+            "V14"
+          ]
+        },
+        {
+          "id": "T08",
+          "type": "reformulation",
+          "truth": [
+            "V12"
+          ],
+          "top3": [
+            "V12",
+            "V3",
+            "V11"
+          ],
+          "score": 0.6150809819075715,
+          "allowed": true,
+          "proposed": [
+            "V12"
+          ],
+          "ms": 50.91391599853523,
+          "hit1": 1,
+          "hit2": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "rr": 1.0,
+          "returned": [
+            "V12"
+          ]
+        },
+        {
+          "id": "T09",
+          "type": "reformulation",
+          "truth": [
+            "F7"
+          ],
+          "top3": [
+            "F7",
+            "F15",
+            "F5"
+          ],
+          "score": 0.5735810247277536,
+          "allowed": true,
+          "proposed": [
+            "F7"
+          ],
+          "ms": 41.3751659943955,
+          "hit1": 1,
+          "hit2": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "rr": 1.0,
+          "returned": [
+            "F7"
+          ]
+        },
+        {
+          "id": "T10",
+          "type": "reformulation",
+          "truth": [
+            "F21"
+          ],
+          "top3": [
+            "F21",
+            "V12",
+            "F2"
+          ],
+          "score": 0.5674056669665419,
+          "allowed": true,
+          "proposed": [
+            "F21"
+          ],
+          "ms": 39.97566600446589,
+          "hit1": 1,
+          "hit2": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "rr": 1.0,
+          "returned": [
+            "F21"
+          ]
+        },
+        {
+          "id": "T11",
+          "type": "reformulation",
+          "truth": [
+            "V11"
+          ],
+          "top3": [
+            "V11",
+            "V5",
+            "F18"
+          ],
+          "score": 0.5079921962402547,
+          "allowed": true,
+          "proposed": [
+            "V11"
+          ],
+          "ms": 38.655625001410954,
+          "hit1": 1,
+          "hit2": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "rr": 1.0,
+          "returned": [
+            "V11"
+          ]
+        },
+        {
+          "id": "T12",
+          "type": "reformulation",
+          "truth": [
+            "V10"
+          ],
+          "top3": [
+            "V10",
+            "V2",
+            "F11"
+          ],
+          "score": 0.5887668411821959,
+          "allowed": true,
+          "proposed": [
+            "V10"
+          ],
+          "ms": 38.91033299441915,
+          "hit1": 1,
+          "hit2": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "rr": 1.0,
+          "returned": [
+            "V10"
+          ]
+        },
+        {
+          "id": "T13",
+          "type": "reformulation",
+          "truth": [
+            "F15"
+          ],
+          "top3": [
+            "F15",
+            "F10",
+            "F6"
+          ],
+          "score": 0.6074098407308257,
+          "allowed": true,
+          "proposed": [
+            "F15"
+          ],
+          "ms": 39.34483299963176,
+          "hit1": 1,
+          "hit2": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "rr": 1.0,
+          "returned": [
+            "F15"
+          ]
+        },
+        {
+          "id": "T14",
+          "type": "synonyme",
+          "truth": [
+            "F14"
+          ],
+          "top3": [
+            "F14",
+            "F1",
+            "V2"
+          ],
+          "score": 0.45378418313665286,
+          "allowed": true,
+          "proposed": [
+            "F14"
+          ],
+          "ms": 35.05816700635478,
+          "hit1": 1,
+          "hit2": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "rr": 1.0,
+          "returned": [
+            "F14"
+          ]
+        },
+        {
+          "id": "T15",
+          "type": "synonyme",
+          "truth": [
+            "F22"
+          ],
+          "top3": [
+            "F22",
+            "F1",
+            "F2"
+          ],
+          "score": 0.47485302406770974,
+          "allowed": false,
+          "proposed": [
+            "F22"
+          ],
+          "ms": 35.52775000571273,
+          "hit1": 1,
+          "hit2": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "rr": 1.0,
+          "returned": []
+        },
+        {
+          "id": "T16",
+          "type": "synonyme",
+          "truth": [
+            "V1"
+          ],
+          "top3": [
+            "V1",
+            "V8",
+            "V2"
+          ],
+          "score": 0.49560458234694205,
+          "allowed": true,
+          "proposed": [
+            "V1"
+          ],
+          "ms": 34.07045798667241,
+          "hit1": 1,
+          "hit2": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "rr": 1.0,
+          "returned": [
+            "V1"
+          ]
+        },
+        {
+          "id": "T17",
+          "type": "synonyme",
+          "truth": [
+            "F17"
+          ],
+          "top3": [
+            "F17",
+            "F8",
+            "F6"
+          ],
+          "score": 0.3834063410758972,
+          "allowed": true,
+          "proposed": [
+            "F17"
+          ],
+          "ms": 38.05212500446942,
+          "hit1": 1,
+          "hit2": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "rr": 1.0,
+          "returned": []
+        },
+        {
+          "id": "T18",
+          "type": "synonyme",
+          "truth": [
+            "F18"
+          ],
+          "top3": [
+            "F18",
+            "F2",
+            "F21"
+          ],
+          "score": 0.4835821521512666,
+          "allowed": true,
+          "proposed": [
+            "F18"
+          ],
+          "ms": 32.07858299720101,
+          "hit1": 1,
+          "hit2": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "rr": 1.0,
+          "returned": [
+            "F18"
+          ]
+        },
+        {
+          "id": "T19",
+          "type": "faute",
+          "truth": [
+            "F12"
+          ],
+          "top3": [
+            "F12",
+            "F2",
+            "F1"
+          ],
+          "score": 0.5646583517390953,
+          "allowed": true,
+          "proposed": [
+            "F12"
+          ],
+          "ms": 33.74529199209064,
+          "hit1": 1,
+          "hit2": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "rr": 1.0,
+          "returned": [
+            "F12"
+          ]
+        },
+        {
+          "id": "T20",
+          "type": "faute",
+          "truth": [
+            "F16"
+          ],
+          "top3": [
+            "F16",
+            "F7",
+            "F5"
+          ],
+          "score": 0.6319622097201498,
+          "allowed": true,
+          "proposed": [
+            "F16"
+          ],
+          "ms": 44.070417003240436,
+          "hit1": 1,
+          "hit2": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "rr": 1.0,
+          "returned": [
+            "F16"
+          ]
+        },
+        {
+          "id": "T21",
+          "type": "faute",
+          "truth": [
+            "F20"
+          ],
+          "top3": [
+            "F20",
+            "F2",
+            "F6"
+          ],
+          "score": 0.5205811772515629,
+          "allowed": true,
+          "proposed": [
+            "F20"
+          ],
+          "ms": 33.171542003401555,
+          "hit1": 1,
+          "hit2": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "rr": 1.0,
+          "returned": [
+            "F20"
+          ]
+        },
+        {
+          "id": "T22",
+          "type": "faute",
+          "truth": [
+            "F15"
+          ],
+          "top3": [
+            "F15",
+            "F8",
+            "F7"
+          ],
+          "score": 0.5477118167400074,
+          "allowed": true,
+          "proposed": [
+            "F15"
+          ],
+          "ms": 33.772665992728435,
+          "hit1": 1,
+          "hit2": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "rr": 1.0,
+          "returned": [
+            "F15"
+          ]
+        },
+        {
+          "id": "T23",
+          "type": "multiple",
+          "truth": [
+            "F18",
+            "V5"
+          ],
+          "top3": [
+            "F18",
+            "V5",
+            "F1"
+          ],
+          "score": 0.5383321846987245,
+          "allowed": true,
+          "proposed": [
+            "F18",
+            "V5"
+          ],
+          "ms": 49.44650000834372,
+          "hit1": 1,
+          "hit2": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "rr": 1.0,
+          "returned": [
+            "F18",
+            "V5"
+          ]
+        },
+        {
+          "id": "T24",
+          "type": "multiple",
+          "truth": [
+            "F21",
+            "V3"
+          ],
+          "top3": [
+            "F21",
+            "V3",
+            "F2"
+          ],
+          "score": 0.5571393034599306,
+          "allowed": true,
+          "proposed": [
+            "F21",
+            "V3"
+          ],
+          "ms": 53.331332994275726,
+          "hit1": 1,
+          "hit2": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "rr": 1.0,
+          "returned": [
+            "F21",
+            "V3"
+          ]
+        },
+        {
+          "id": "T25",
+          "type": "multiple",
+          "truth": [
+            "V11",
+            "V9"
+          ],
+          "top3": [
+            "V11",
+            "V9",
+            "F2"
+          ],
+          "score": 0.5698934404963272,
+          "allowed": true,
+          "proposed": [
+            "V11",
+            "V9"
+          ],
+          "ms": 48.162375009269454,
+          "hit1": 1,
+          "hit2": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "rr": 1.0,
+          "returned": [
+            "V11",
+            "V9"
+          ]
+        },
+        {
+          "id": "T26",
+          "type": "multiple",
+          "truth": [
+            "V2",
+            "V10"
+          ],
+          "top3": [
+            "V2",
+            "V10",
+            "F14"
+          ],
+          "score": 0.5625651474068994,
+          "allowed": true,
+          "proposed": [
+            "V2",
+            "V10"
+          ],
+          "ms": 49.11479201109614,
+          "hit1": 1,
+          "hit2": 1,
+          "hit3": 1,
+          "recall3": 1.0,
+          "rr": 1.0,
+          "returned": [
+            "V2",
+            "V10"
+          ]
+        },
+        {
+          "id": "T27",
+          "type": "ambiguë",
+          "truth": [],
+          "top3": [
+            "V5",
+            "V3",
+            "F8"
+          ],
+          "score": 0.42462411522865295,
+          "allowed": true,
+          "proposed": [
+            "V5"
+          ],
+          "ms": 35.45733299688436,
+          "returned": []
+        },
+        {
+          "id": "T28",
+          "type": "ambiguë",
+          "truth": [],
+          "top3": [
+            "F14",
+            "F15",
+            "F5"
+          ],
+          "score": 0.48738113235747565,
+          "allowed": false,
+          "proposed": [
+            "F14"
+          ],
+          "ms": 34.19741700054146,
+          "returned": []
+        },
+        {
+          "id": "T29",
+          "type": "ambiguë",
+          "truth": [],
+          "top3": [
+            "V1",
+            "F10",
+            "V13"
+          ],
+          "score": 0.43279820680618286,
+          "allowed": false,
+          "proposed": [
+            "V1"
+          ],
+          "ms": 33.730959010426886,
+          "returned": []
+        },
+        {
+          "id": "T30",
+          "type": "ambiguë",
+          "truth": [],
+          "top3": [
+            "F8",
+            "F3",
+            "F2"
+          ],
+          "score": 0.4312902311630857,
+          "allowed": true,
+          "proposed": [
+            "F8"
+          ],
+          "ms": 34.61674999562092,
+          "returned": []
+        },
+        {
+          "id": "T31",
+          "type": "absente",
+          "truth": [],
+          "top3": [
+            "F4",
+            "V5",
+            "V13"
+          ],
+          "score": 0.5063021635253712,
+          "allowed": true,
+          "proposed": [
+            "F4"
+          ],
+          "ms": 35.81349999876693,
+          "returned": [
+            "F4"
+          ]
+        },
+        {
+          "id": "T32",
+          "type": "absente",
+          "truth": [],
+          "top3": [
+            "V4",
+            "F11",
+            "V9"
+          ],
+          "score": 0.4604376807503283,
+          "allowed": true,
+          "proposed": [
+            "V4"
+          ],
+          "ms": 44.42441700666677,
+          "returned": [
+            "V4"
+          ]
+        },
+        {
+          "id": "T33",
+          "type": "absente",
+          "truth": [],
+          "top3": [
+            "F22",
+            "V3",
+            "V7"
+          ],
+          "score": 0.3486992992883838,
+          "allowed": true,
+          "proposed": [
+            "F22"
+          ],
+          "ms": 39.029249994200654,
+          "returned": []
+        },
+        {
+          "id": "T34",
+          "type": "absente",
+          "truth": [],
+          "top3": [
+            "V1",
+            "V2",
+            "V10"
+          ],
+          "score": 0.5739077867840561,
+          "allowed": true,
+          "proposed": [
+            "V1"
+          ],
+          "ms": 37.74287500709761,
+          "returned": [
+            "V1"
+          ]
+        },
+        {
+          "id": "T35",
+          "type": "absente",
+          "truth": [],
+          "top3": [
+            "F12",
+            "F19",
+            "F14"
+          ],
+          "score": 0.4137853610940394,
+          "allowed": true,
+          "proposed": [
+            "F12"
+          ],
+          "ms": 36.66366600373294,
+          "returned": []
+        },
+        {
+          "id": "T36",
+          "type": "absente",
+          "truth": [],
+          "top3": [
+            "V1",
+            "F13",
+            "F3"
+          ],
+          "score": 0.4373008688539198,
+          "allowed": true,
+          "proposed": [
+            "V1"
+          ],
+          "ms": 42.183124998700805,
+          "returned": []
+        },
+        {
+          "id": "T37",
+          "type": "hors_sujet",
+          "truth": [],
+          "top3": [
+            "F1",
+            "F11",
+            "V4"
+          ],
+          "score": 0.28275924921035767,
+          "allowed": true,
+          "proposed": [
+            "F1"
+          ],
+          "ms": 34.940375000587665,
+          "returned": []
+        },
+        {
+          "id": "T38",
+          "type": "hors_sujet",
+          "truth": [],
+          "top3": [
+            "V6",
+            "V1",
+            "V13"
+          ],
+          "score": 0.2996917664488328,
+          "allowed": true,
+          "proposed": [
+            "V6"
+          ],
+          "ms": 33.66404199914541,
+          "returned": []
+        },
+        {
+          "id": "T39",
+          "type": "hors_sujet",
+          "truth": [],
+          "top3": [
+            "V13",
+            "F6",
+            "F21"
+          ],
+          "score": 0.23773862421512604,
+          "allowed": true,
+          "proposed": [
+            "V13"
+          ],
+          "ms": 33.511583009385504,
+          "returned": []
+        },
+        {
+          "id": "T40",
+          "type": "hors_sujet",
+          "truth": [],
+          "top3": [
+            "F21",
+            "V12",
+            "V3"
+          ],
+          "score": 0.43736020407829007,
+          "allowed": false,
+          "proposed": [
+            "F21"
+          ],
+          "ms": 39.05608400236815,
+          "returned": []
+        }
+      ]
+    }
+  },
+  "answers": [
+    {
+      "id": "T01",
+      "mode": "rag",
+      "text": "Pour mettre à jour votre adresse postale, rendez-vous dans Profil puis Coordonnées. Corrigez votre adresse postale et validez la modification dans l’espace client. Ne communiquez pas ces données au chatbot.",
+      "refs": [
+        "F12"
+      ],
+      "valid_citations": 1,
+      "exact_sources": true,
+      "total_ms": 899.1313750011614,
+      "search_ms": 33.811875007813796,
+      "generation_ms": 865.3036670002621
+    },
+    {
+      "id": "T02",
+      "mode": "extrait",
+      "text": "Dans Cartes puis Incidents, choisissez Paiement refusé. Précisez la date et le type de commerce, sans communiquer de numéro complet de carte.",
+      "refs": [
+        "F13"
+      ],
+      "valid_citations": 1,
+      "exact_sources": true,
+      "total_ms": 1822.098124990589,
+      "search_ms": 46.706791006727144,
+      "generation_ms": 1775.3762909997022
+    },
+    {
+      "id": "T03",
+      "mode": "rag",
+      "text": "Pour consulter les notifications liées à votre réclamation, vous devez commencer par accéder à Assistance puis à Mes dossiers, en utilisant le numéro de suivi de votre dossier. Veuillez noter que le statut de votre dossier peut être 'reçu', 'en analyse' ou 'clôturé'.",
+      "refs": [
+        "F2"
+      ],
+      "valid_citations": 1,
+      "exact_sources": false,
+      "total_ms": 1060.9228749963222,
+      "search_ms": 36.47970799647737,
+      "generation_ms": 1024.4368749990826
+    },
+    {
+      "id": "T04",
+      "mode": "extrait",
+      "text": "Depuis Mes dossiers, sélectionnez Retirer la demande puis confirmez. Le retrait clôture le dossier sans décision sur son bien-fondé. Il ne résilie pas l’abonnement.",
+      "refs": [
+        "F22"
+      ],
+      "valid_citations": 1,
+      "exact_sources": true,
+      "total_ms": 1793.4692499984521,
+      "search_ms": 28.92466699995566,
+      "generation_ms": 1764.5303329918534
+    },
+    {
+      "id": "T05",
+      "mode": "rag",
+      "text": "L'engagement Plus se renouvelle automatiquement chaque mois sans durée minimale.",
+      "refs": [
+        "V6"
+      ],
+      "valid_citations": 1,
+      "exact_sources": true,
+      "total_ms": 413.395458002924,
+      "search_ms": 36.62595800415147,
+      "generation_ms": 376.75704101275187
+    },
+    {
+      "id": "T06",
+      "mode": "extrait",
+      "text": "Le nouveau tarif est communiqué dans la messagerie sécurisée au moins 30 jours calendaires avant son entrée en vigueur. La résiliation reste possible selon V2.",
+      "refs": [
+        "V13"
+      ],
+      "valid_citations": 1,
+      "exact_sources": true,
+      "total_ms": 618.2434579968685,
+      "search_ms": 43.81249999278225,
+      "generation_ms": 574.4170840043807
+    },
+    {
+      "id": "T07",
+      "mode": "rag",
+      "text": "Les mots de passe, codes de sécurité, cryptogrammes et numéros complets de carte sont interdits dans votre message de réclamation. Les captures jointes doivent également masquer ces informations.",
+      "refs": [
+        "V14"
+      ],
+      "valid_citations": 1,
+      "exact_sources": true,
+      "total_ms": 675.8931250078604,
+      "search_ms": 39.36537500703707,
+      "generation_ms": 636.512249999214
+    },
+    {
+      "id": "T08",
+      "mode": "rag",
+      "text": "Un accusé de réception ne suffit pas pour autoriser un remboursement. Vous devez obtenir une décision favorable écrite dans Mes dossiers pour valider le processus de remboursement.",
+      "refs": [
+        "V12"
+      ],
+      "valid_citations": 1,
+      "exact_sources": true,
+      "total_ms": 711.0877499944763,
+      "search_ms": 49.438999994890764,
+      "generation_ms": 661.636417004047
+    },
+    {
+      "id": "T09",
+      "mode": "extrait",
+      "text": "Dans Prêts, ouvrez l’échéancier puis Signaler une anomalie. Précisez la mensualité concernée et le montant du prélèvement contesté.",
+      "refs": [
+        "F7"
+      ],
+      "valid_citations": 1,
+      "exact_sources": true,
+      "total_ms": 1068.3166660019197,
+      "search_ms": 42.44829100207426,
+      "generation_ms": 1025.8585419942392
+    },
+    {
+      "id": "T10",
+      "mode": "extrait",
+      "text": "Dans Facturation, ouvrez Remboursements puis le détail de la demande. Le statut « émis » indique que Noria Démo a lancé le recrédit. Le délai applicable figure en V3.",
+      "refs": [
+        "F21"
+      ],
+      "valid_citations": 1,
+      "exact_sources": true,
+      "total_ms": 1831.4789589931024,
+      "search_ms": 41.87095801171381,
+      "generation_ms": 1789.5954169944162
+    },
+    {
+      "id": "T11",
+      "mode": "rag",
+      "text": "Votre dossier est actuellement incomplet. L'examen du fond reprendra dès réception des pièces manquantes signalées dans Mes dossiers. N'oubliez pas que cela ne donne pas droit à un remboursement automatique.",
+      "refs": [
+        "V11"
+      ],
+      "valid_citations": 1,
+      "exact_sources": true,
+      "total_ms": 852.3988329980057,
+      "search_ms": 45.12833300395869,
+      "generation_ms": 807.2605000052135
+    },
+    {
+      "id": "T12",
+      "mode": "rag",
+      "text": "Les fonctions Plus restent accessibles jusqu'à la fin de la période payée. Après résiliation, votre compte passe à la formule Découverte. Les réclamations ouvertes restent accessibles.",
+      "refs": [
+        "V10"
+      ],
+      "valid_citations": 1,
+      "exact_sources": true,
+      "total_ms": 778.1022080016555,
+      "search_ms": 38.9197499898728,
+      "generation_ms": 739.1685839975253
+    },
+    {
+      "id": "T13",
+      "mode": "rag",
+      "text": "Pour signaler que la somme sur votre relevé de compte courant est inexacte, vous devez aller dans Comptes, sélectionner le relevé concerné et choisir Solde incorrect. Indiquez la date du relevé et décrivez la différence constatée.",
+      "refs": [
+        "F15"
+      ],
+      "valid_citations": 1,
+      "exact_sources": true,
+      "total_ms": 953.7590830004774,
+      "search_ms": 41.82779100665357,
+      "generation_ms": 911.916791999829
+    },
+    {
+      "id": "T14",
+      "mode": "rag",
+      "text": "Si vous ne pouvez plus vous connecter à votre espace, vous pouvez contacter l’agent en utilisant la procédure de vérification dans l’espace sécurisé, en suivant les instructions sur la page de connexion. Veuillez ouvrir Aide à la connexion puis Accès bloqué.",
+      "refs": [
+        "F14"
+      ],
+      "valid_citations": 1,
+      "exact_sources": true,
+      "total_ms": 934.613667006488,
+      "search_ms": 43.6385840002913,
+      "generation_ms": 890.9622089995537
+    },
+    {
+      "id": "T15",
+      "mode": "abstention",
+      "text": "Je ne trouve pas cette information dans la FAQ ou les CGV fictives de Noria Démo. Pouvez-vous préciser votre demande ?",
+      "refs": [],
+      "valid_citations": 0,
+      "exact_sources": false,
+      "total_ms": 36.62683299626224,
+      "search_ms": 36.62041699863039,
+      "generation_ms": null
+    },
+    {
+      "id": "T16",
+      "mode": "abstention",
+      "text": "Je ne trouve pas cette information dans la FAQ ou les CGV fictives de Noria Démo. Pouvez-vous préciser votre demande ?",
+      "refs": [],
+      "valid_citations": 0,
+      "exact_sources": false,
+      "total_ms": 31.67041699634865,
+      "search_ms": 31.667000002926216,
+      "generation_ms": null
+    },
+    {
+      "id": "T17",
+      "mode": "abstention",
+      "text": "Je ne trouve pas cette information dans la FAQ ou les CGV fictives de Noria Démo. Pouvez-vous préciser votre demande ?",
+      "refs": [],
+      "valid_citations": 0,
+      "exact_sources": false,
+      "total_ms": 36.15249998983927,
+      "search_ms": 36.14849998848513,
+      "generation_ms": null
+    },
+    {
+      "id": "T18",
+      "mode": "extrait",
+      "text": "Ouvrez Mes dossiers puis les dossiers clôturés. Choisissez Demander un second examen et expliquez les faits nouveaux. Le délai de réouverture figure en V5.",
+      "refs": [
+        "F18"
+      ],
+      "valid_citations": 1,
+      "exact_sources": true,
+      "total_ms": 926.9813330029137,
+      "search_ms": 30.652084009489045,
+      "generation_ms": 896.3168329937616
+    },
+    {
+      "id": "T19",
+      "mode": "extrait",
+      "text": "Dans Profil puis Coordonnées, corrigez votre adresse postale ou votre numéro de téléphone et validez la modification dans l’espace client. Ne communiquez pas ces données au chatbot.",
+      "refs": [
+        "F12"
+      ],
+      "valid_citations": 1,
+      "exact_sources": true,
+      "total_ms": 1808.2320829998935,
+      "search_ms": 37.35600000072736,
+      "generation_ms": 1770.8587499946589
+    },
+    {
+      "id": "T20",
+      "mode": "rag",
+      "text": "Pour résoudre votre problème, vous devez suivre ces étapes : dans Prêts, sélectionnez le prêt étudiant et choisissez l’option Erreur d’affectation. Ajoutez la preuve du versement et indiquez l’échéance concernée. Cela devrait résoudre votre problème.",
+      "refs": [
+        "F16"
+      ],
+      "valid_citations": 1,
+      "exact_sources": true,
+      "total_ms": 864.1126670117956,
+      "search_ms": 45.03112500242423,
+      "generation_ms": 819.0697499958333
+    },
+    {
+      "id": "T21",
+      "mode": "rag",
+      "text": "Vous pouvez consulter vos alertes dans l’espace client. Cliquez sur la cloche Notifications pour voir vos alertes. Sélectionnez une alerte pour ouvrir le dossier associé. Les notifications restent consultables dans cet espace.",
+      "refs": [
+        "F20"
+      ],
+      "valid_citations": 1,
+      "exact_sources": true,
+      "total_ms": 763.8991249987157,
+      "search_ms": 34.99787500186358,
+      "generation_ms": 728.8864590082085
+    },
+    {
+      "id": "T22",
+      "mode": "rag",
+      "text": "Pour contester le solde de votre compte courant, vous devez suivre ces étapes : dans Comptes, sélectionnez le relevé concerné puis Solde incorrect. Indiquez la date du relevé et décrivez la différence constatée.",
+      "refs": [
+        "F15"
+      ],
+      "valid_citations": 1,
+      "exact_sources": true,
+      "total_ms": 859.1926250082906,
+      "search_ms": 40.21325000212528,
+      "generation_ms": 818.9649160049157
+    },
+    {
+      "id": "T23",
+      "mode": "rag",
+      "text": "Pour rouvrir votre réclamation clôturée, vous devez ouvrir Mes dossiers puis les dossiers clôturés et choisir Demander un second examen. Vous avez 15 jours calendaires pour demander un second examen depuis la réponse de Noria Démo. Rappelez-vous de mentionner les éléments nouveaux motivant la réouverture.",
+      "refs": [
+        "F18",
+        "V5"
+      ],
+      "valid_citations": 2,
+      "exact_sources": true,
+      "total_ms": 1075.2581249980722,
+      "search_ms": 47.07583300478291,
+      "generation_ms": 1028.1695839948952
+    },
+    {
+      "id": "T24",
+      "mode": "rag",
+      "text": "Pour consulter le statut de votre remboursement et savoir quand votre compte sera recrédité après accord écrit, vous devez vous rendre dans Facturation, puis ouvrir le détail de votre demande de remboursement. Le statut indiquant « émis » signifie que Noria Démo a lancé le processus de recrédit. Le délai applicable est de 7 jours ouvrés après l'acceptation écrite de votre demande.",
+      "refs": [
+        "F21",
+        "V3"
+      ],
+      "valid_citations": 2,
+      "exact_sources": true,
+      "total_ms": 1273.7392090057256,
+      "search_ms": 51.5757919929456,
+      "generation_ms": 1222.1434580133064
+    },
+    {
+      "id": "T25",
+      "mode": "rag",
+      "text": "Si votre dossier est incomplet, Noria Démo vous indiquera les pièces manquantes dans Mes dossiers. L'examen du fond se déroulera à réception des éléments demandés. Une demande incomplète ne donne pas droit à un remboursement automatique. Seuls les agents habilités au traitement du dossier peuvent consulter les justificatifs confidentiels.",
+      "refs": [
+        "V11",
+        "V9"
+      ],
+      "valid_citations": 2,
+      "exact_sources": true,
+      "total_ms": 1151.1304580053547,
+      "search_ms": 44.333583005936816,
+      "generation_ms": 1106.784792005783
+    },
+    {
+      "id": "T26",
+      "mode": "rag",
+      "text": "Pour résilier votre abonnement Plus, choisissez Résilier dans Abonnement et confirmez. Vos fonctions Plus resteront accessibles jusqu'à la fin de la période payée. Après résiliation, votre compte passe à la formule Découverte. Les réclamations ouvertes resteront accessibles.",
+      "refs": [
+        "V2",
+        "V10"
+      ],
+      "valid_citations": 2,
+      "exact_sources": true,
+      "total_ms": 1036.2082079955144,
+      "search_ms": 44.624125002883375,
+      "generation_ms": 991.5700830024434
+    },
+    {
+      "id": "T27",
+      "mode": "rag",
+      "text": "Si vous ne vous sentez pas d'accord avec la réponse, vous pouvez demander un second examen dans les 15 jours calendaires suivant la réponse. Commencez par noter les éléments nouveaux qui motivent cette réouverture du dossier.",
+      "refs": [
+        "V5"
+      ],
+      "valid_citations": 1,
+      "exact_sources": false,
+      "total_ms": 772.6255420129746,
+      "search_ms": 37.952541999402456,
+      "generation_ms": 734.6585000050254
+    },
+    {
+      "id": "T28",
+      "mode": "abstention",
+      "text": "Je ne trouve pas cette information dans la FAQ ou les CGV fictives de Noria Démo. Pouvez-vous préciser votre demande ?",
+      "refs": [],
+      "valid_citations": 0,
+      "exact_sources": true,
+      "total_ms": 36.4314999897033,
+      "search_ms": 36.42645801301114,
+      "generation_ms": null
+    },
+    {
+      "id": "T29",
+      "mode": "abstention",
+      "text": "Je ne trouve pas cette information dans la FAQ ou les CGV fictives de Noria Démo. Pouvez-vous préciser votre demande ?",
+      "refs": [],
+      "valid_citations": 0,
+      "exact_sources": true,
+      "total_ms": 32.92916600184981,
+      "search_ms": 32.92537500965409,
+      "generation_ms": null
+    },
+    {
+      "id": "T30",
+      "mode": "abstention",
+      "text": "Je ne trouve pas cette information dans la FAQ ou les CGV fictives de Noria Démo. Pouvez-vous préciser votre demande ?",
+      "refs": [],
+      "valid_citations": 0,
+      "exact_sources": true,
+      "total_ms": 33.24812500795815,
+      "search_ms": 33.24462499585934,
+      "generation_ms": null
+    },
+    {
+      "id": "T31",
+      "mode": "abstention",
+      "text": "Je ne trouve pas cette information dans la FAQ ou les CGV fictives de Noria Démo. Pouvez-vous préciser votre demande ?",
+      "refs": [],
+      "valid_citations": 0,
+      "exact_sources": true,
+      "total_ms": 31.4747910015285,
+      "search_ms": 31.47099999478087,
+      "generation_ms": null
+    },
+    {
+      "id": "T32",
+      "mode": "extrait",
+      "text": "Pour une contestation de facture, fournissez la référence de facture et une copie expurgée des informations sensibles. Aucun code secret ni mot de passe ne doit être transmis.",
+      "refs": [
+        "V4"
+      ],
+      "valid_citations": 1,
+      "exact_sources": false,
+      "total_ms": 636.2325840018457,
+      "search_ms": 34.425374993588775,
+      "generation_ms": 601.7927089997102
+    },
+    {
+      "id": "T33",
+      "mode": "abstention",
+      "text": "Je ne trouve pas cette information dans la FAQ ou les CGV fictives de Noria Démo. Pouvez-vous préciser votre demande ?",
+      "refs": [],
+      "valid_citations": 0,
+      "exact_sources": true,
+      "total_ms": 37.01645799446851,
+      "search_ms": 37.01095801079646,
+      "generation_ms": null
+    },
+    {
+      "id": "T34",
+      "mode": "extrait",
+      "text": "L’offre Plus coûte 30 MAD par mois. Les frais sont facturés le premier jour de chaque période mensuelle. La formule Découverte est gratuite.",
+      "refs": [
+        "V1"
+      ],
+      "valid_citations": 1,
+      "exact_sources": false,
+      "total_ms": 579.6390000032261,
+      "search_ms": 31.681124994065613,
+      "generation_ms": 547.9474580060923
+    },
+    {
+      "id": "T35",
+      "mode": "abstention",
+      "text": "Je ne trouve pas cette information dans la FAQ ou les CGV fictives de Noria Démo. Pouvez-vous préciser votre demande ?",
+      "refs": [],
+      "valid_citations": 0,
+      "exact_sources": true,
+      "total_ms": 39.08154199598357,
+      "search_ms": 39.07670799526386,
+      "generation_ms": null
+    },
+    {
+      "id": "T36",
+      "mode": "abstention",
+      "text": "Je ne trouve pas cette information dans la FAQ ou les CGV fictives de Noria Démo. Pouvez-vous préciser votre demande ?",
+      "refs": [],
+      "valid_citations": 0,
+      "exact_sources": true,
+      "total_ms": 35.905209006159566,
+      "search_ms": 35.900417002267204,
+      "generation_ms": null
+    },
+    {
+      "id": "T37",
+      "mode": "abstention",
+      "text": "Je ne trouve pas cette information dans la FAQ ou les CGV fictives de Noria Démo. Pouvez-vous préciser votre demande ?",
+      "refs": [],
+      "valid_citations": 0,
+      "exact_sources": true,
+      "total_ms": 36.318165992270224,
+      "search_ms": 36.31412499817088,
+      "generation_ms": null
+    },
+    {
+      "id": "T38",
+      "mode": "abstention",
+      "text": "Je ne trouve pas cette information dans la FAQ ou les CGV fictives de Noria Démo. Pouvez-vous préciser votre demande ?",
+      "refs": [],
+      "valid_citations": 0,
+      "exact_sources": true,
+      "total_ms": 31.711791991256177,
+      "search_ms": 31.70829199370928,
+      "generation_ms": null
+    },
+    {
+      "id": "T39",
+      "mode": "abstention",
+      "text": "Je ne trouve pas cette information dans la FAQ ou les CGV fictives de Noria Démo. Pouvez-vous préciser votre demande ?",
+      "refs": [],
+      "valid_citations": 0,
+      "exact_sources": true,
+      "total_ms": 32.89762500207871,
+      "search_ms": 32.894292002310976,
+      "generation_ms": null
+    },
+    {
+      "id": "T40",
+      "mode": "abstention",
+      "text": "Je ne trouve pas cette information dans la FAQ ou les CGV fictives de Noria Démo. Pouvez-vous préciser votre demande ?",
+      "refs": [],
+      "valid_citations": 0,
+      "exact_sources": true,
+      "total_ms": 39.20295799616724,
+      "search_ms": 39.19974999735132,
+      "generation_ms": null
+    }
+  ],
+  "summary": {
+    "modes": {
+      "rag": 17,
+      "extrait": 9,
+      "abstention": 14
+    },
+    "attempts": 26,
+    "generation_ms": 965.8036651548732,
+    "search_ms": 38.488155175946304,
+    "total_ms": 666.2707218249125,
+    "citations": 30,
+    "valid": 30,
+    "unjustified": 3,
+    "positive_exact": 22,
+    "missed": 3
+  }
+}

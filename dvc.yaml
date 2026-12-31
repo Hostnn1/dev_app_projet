@@ -1,0 +1,81 @@
+stages:
+  dataset:
+    cmd: .venv-api/bin/python scripts/pipeline_ops.py dataset
+    deps:
+      - data/raw/complaints.zip
+      - reports/results.json
+      - scripts/pipeline_ops.py
+      - scripts/manifest.py
+    outs:
+      - reports/ops/dataset.json:
+          cache: false
+  classification:
+    cmd: .venv-api/bin/python scripts/pipeline_ops.py classification
+    deps:
+      - reports/ops/dataset.json
+      - models/classifier.joblib
+      - models/experiments/phase3
+      - reports/phase3_results.json
+      - reports/phase3_selection.json
+      - reports/model_comparison.csv
+      - reports/artifacts_manifest.json
+      - scripts/run_phase3.py
+      - scripts/phase3_ml.py
+      - scripts/phase3_search.py
+      - scripts/manifest.py
+      - scripts/pipeline_ops.py
+      - src/ml_service.py
+      - src/config.py
+      - src/preprocess.py
+      - src/train.py
+      - requirements.txt
+    params: [tfidf, classifier]
+    outs:
+      - reports/ops/classification.json:
+          cache: false
+  partitions:
+    cmd: .venv-api/bin/python scripts/pipeline_ops.py partitions
+    deps:
+      - reports/ops/classification.json
+      - reports/ops/dataset.json
+      - data/raw/complaints.zip
+      - src/preprocess.py
+      - src/train.py
+      - scripts/pipeline_ops.py
+      - scripts/phase3_ml.py
+      - reports/phase3_results.json
+    params: [data]
+    outs:
+      - reports/ops/partitions.json:
+          cache: false
+  documents:
+    cmd: .venv-api/bin/python scripts/pipeline_ops.py documents
+    deps:
+      - knowledge
+      - evaluation
+      - src/rag_index.py
+      - src/retrieval.py
+      - src/config.py
+      - src/rag.py
+      - scripts/pipeline_ops.py
+      - scripts/evaluate_rag.py
+      - scripts/verify_phase6.py
+      - reports/phase6_selection.json
+      - reports/phase6_results.json
+      - reports/phase6_models.json
+      - reports/phase6_review.csv
+      - reports/rag_comparison.csv
+      - notebooks/03_RAG_Assistant_Evaluation.ipynb
+    params: [rag]
+    outs:
+      - reports/ops/documents.json:
+          cache: false
+  metrics:
+    cmd: .venv-api/bin/python scripts/pipeline_ops.py metrics
+    deps:
+      - reports/ops/partitions.json
+      - reports/ops/documents.json
+      - scripts/pipeline_ops.py
+    metrics:
+      - reports/ops/metrics.json:
+          cache: false

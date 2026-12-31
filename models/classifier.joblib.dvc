@@ -1,0 +1,5 @@
+outs:
+- md5: a42cc8a7c0f221b20dff3b4d508712ea
+  size: 1286850
+  hash: md5
+  path: classifier.joblib

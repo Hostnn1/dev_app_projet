@@ -1,0 +1,61 @@
+{
+  "ollama": "0.40.21",
+  "python": "3.14.5",
+  "machine": "arm64",
+  "ram": 25769803776,
+  "models": {
+    "embed": {
+      "name": "bge-m3:latest",
+      "size_bytes": 1157672605,
+      "digest": "7907646426070047a77226ac3e684fbbe8410524f7b4a74d02837e43f2146bab",
+      "quantization": "F16",
+      "calls": [
+        {
+          "resident_before": false,
+          "wall_ms": 1149.3663329893025,
+          "load_ms": 1047.775667
+        },
+        {
+          "resident_before": true,
+          "wall_ms": 32.858291000593454,
+          "load_ms": 2.728542
+        }
+      ],
+      "dimension": 1024
+    },
+    "generate": {
+      "name": "qwen2.5:3b",
+      "size_bytes": 1929912432,
+      "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+      "quantization": "Q4_K_M",
+      "calls": [
+        {
+          "resident_before": false,
+          "wall_ms": 4921.140542006469,
+          "load_ms": 4317.708708,
+          "text": "Une FAQ (Foire Aux Questions) sert à répondre rapidement et de manière concise aux questions fréquemment posées sur un sujet donné, souvent sur des sites web ou des applications.",
+          "tokens": 42
+        },
+        {
+          "resident_before": true,
+          "wall_ms": 382.40225000481587,
+          "load_ms": 0.483375,
+          "text": "Une FAQ (Foire Aux Questions) sert à répondre rapidement et de manière concise aux questions fréquemment posées sur un sujet donné, souvent sur des sites web ou des applications.",
+          "tokens": 42
+        }
+      ]
+    }
+  },
+  "resident": [
+    {
+      "name": "qwen2.5:3b",
+      "size": 2085963693,
+      "size_vram": 2085963693
+    },
+    {
+      "name": "bge-m3:latest",
+      "size": 689187061,
+      "size_vram": 689187061
+    }
+  ]
+}

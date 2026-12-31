@@ -1,0 +1,275 @@
+{
+  "model_sha256": "32df0cd2539f0efe79e0c4df3bdecf1b233dd85c9d21e75869cb4ffb010f82bf",
+  "validation": {
+    "n": 18000,
+    "classes": {
+      "Autres prêts": 1063,
+      "Recouvrement": 4179,
+      "Prêt étudiant": 1089,
+      "Compte bancaire": 1389,
+      "Dossier de crédit": 5216,
+      "Prêt immobilier": 2653,
+      "Carte bancaire": 2061,
+      "Transfert et monnaie virtuelle": 350
+    },
+    "sha256": "d75b4182881da82e76b81a103cc769e0f402c6aa4e2c286a419c2529b5b5e6c5"
+  },
+  "unusable": 0,
+  "lengths": {
+    "nonempty": 383564,
+    "under15": 51,
+    "limits": [
+      {
+        "limit": 6000,
+        "over": 2398,
+        "accepted": 381115
+      },
+      {
+        "limit": 10000,
+        "over": 587,
+        "accepted": 382926
+      },
+      {
+        "limit": 15000,
+        "over": 177,
+        "accepted": 383336
+      }
+    ]
+  },
+  "thresholds": [
+    {
+      "threshold": 0.5,
+      "n": 18000,
+      "accepted": 16106,
+      "review": 1894,
+      "coverage": 0.8947777777777778,
+      "review_rate": 0.10522222222222222,
+      "errors": 1824,
+      "accuracy": 0.8867502793989818,
+      "minority": {
+        "Autres prêts": {
+          "n": 1063,
+          "accepted": 802,
+          "review": 261,
+          "coverage": 0.7544684854186265,
+          "review_rate": 0.24553151458137346,
+          "errors": 214,
+          "accuracy": 0.7331670822942644
+        },
+        "Transfert et monnaie virtuelle": {
+          "n": 350,
+          "accepted": 253,
+          "review": 97,
+          "coverage": 0.7228571428571429,
+          "review_rate": 0.27714285714285714,
+          "errors": 70,
+          "accuracy": 0.7233201581027668
+        },
+        "Prêt étudiant": {
+          "n": 1089,
+          "accepted": 949,
+          "review": 140,
+          "coverage": 0.8714416896235078,
+          "review_rate": 0.12855831037649224,
+          "errors": 105,
+          "accuracy": 0.8893572181243414
+        }
+      }
+    },
+    {
+      "threshold": 0.6,
+      "n": 18000,
+      "accepted": 14666,
+      "review": 3334,
+      "coverage": 0.8147777777777778,
+      "review_rate": 0.18522222222222218,
+      "errors": 1303,
+      "accuracy": 0.9111550525023865,
+      "minority": {
+        "Autres prêts": {
+          "n": 1063,
+          "accepted": 654,
+          "review": 409,
+          "coverage": 0.6152398871119473,
+          "review_rate": 0.3847601128880527,
+          "errors": 151,
+          "accuracy": 0.7691131498470948
+        },
+        "Transfert et monnaie virtuelle": {
+          "n": 350,
+          "accepted": 210,
+          "review": 140,
+          "coverage": 0.6,
+          "review_rate": 0.4,
+          "errors": 50,
+          "accuracy": 0.7619047619047619
+        },
+        "Prêt étudiant": {
+          "n": 1089,
+          "accepted": 852,
+          "review": 237,
+          "coverage": 0.7823691460055097,
+          "review_rate": 0.21763085399449034,
+          "errors": 79,
+          "accuracy": 0.9072769953051643
+        }
+      }
+    },
+    {
+      "threshold": 0.7,
+      "n": 18000,
+      "accepted": 13179,
+      "review": 4821,
+      "coverage": 0.7321666666666666,
+      "review_rate": 0.26783333333333337,
+      "errors": 929,
+      "accuracy": 0.9295090674558009,
+      "minority": {
+        "Autres prêts": {
+          "n": 1063,
+          "accepted": 520,
+          "review": 543,
+          "coverage": 0.4891815616180621,
+          "review_rate": 0.5108184383819379,
+          "errors": 113,
+          "accuracy": 0.7826923076923077
+        },
+        "Transfert et monnaie virtuelle": {
+          "n": 350,
+          "accepted": 174,
+          "review": 176,
+          "coverage": 0.49714285714285716,
+          "review_rate": 0.5028571428571429,
+          "errors": 36,
+          "accuracy": 0.7931034482758621
+        },
+        "Prêt étudiant": {
+          "n": 1089,
+          "accepted": 761,
+          "review": 328,
+          "coverage": 0.6988062442607897,
+          "review_rate": 0.30119375573921026,
+          "errors": 52,
+          "accuracy": 0.9316688567674113
+        }
+      }
+    },
+    {
+      "threshold": 0.75,
+      "n": 18000,
+      "accepted": 12306,
+      "review": 5694,
+      "coverage": 0.6836666666666666,
+      "review_rate": 0.31633333333333336,
+      "errors": 734,
+      "accuracy": 0.9403542987160735,
+      "minority": {
+        "Autres prêts": {
+          "n": 1063,
+          "accepted": 475,
+          "review": 588,
+          "coverage": 0.4468485418626529,
+          "review_rate": 0.5531514581373471,
+          "errors": 92,
+          "accuracy": 0.8063157894736842
+        },
+        "Transfert et monnaie virtuelle": {
+          "n": 350,
+          "accepted": 154,
+          "review": 196,
+          "coverage": 0.44,
+          "review_rate": 0.56,
+          "errors": 28,
+          "accuracy": 0.8181818181818181
+        },
+        "Prêt étudiant": {
+          "n": 1089,
+          "accepted": 717,
+          "review": 372,
+          "coverage": 0.6584022038567493,
+          "review_rate": 0.3415977961432507,
+          "errors": 41,
+          "accuracy": 0.9428172942817294
+        }
+      }
+    },
+    {
+      "threshold": 0.8,
+      "n": 18000,
+      "accepted": 11269,
+      "review": 6731,
+      "coverage": 0.6260555555555556,
+      "review_rate": 0.3739444444444444,
+      "errors": 562,
+      "accuracy": 0.9501286715768924,
+      "minority": {
+        "Autres prêts": {
+          "n": 1063,
+          "accepted": 396,
+          "review": 667,
+          "coverage": 0.37253057384760113,
+          "review_rate": 0.6274694261523989,
+          "errors": 71,
+          "accuracy": 0.8207070707070707
+        },
+        "Transfert et monnaie virtuelle": {
+          "n": 350,
+          "accepted": 132,
+          "review": 218,
+          "coverage": 0.37714285714285717,
+          "review_rate": 0.6228571428571428,
+          "errors": 22,
+          "accuracy": 0.8333333333333334
+        },
+        "Prêt étudiant": {
+          "n": 1089,
+          "accepted": 658,
+          "review": 431,
+          "coverage": 0.6042240587695134,
+          "review_rate": 0.39577594123048665,
+          "errors": 30,
+          "accuracy": 0.9544072948328267
+        }
+      }
+    },
+    {
+      "threshold": 0.9,
+      "n": 18000,
+      "accepted": 8386,
+      "review": 9614,
+      "coverage": 0.4658888888888889,
+      "review_rate": 0.5341111111111111,
+      "errors": 257,
+      "accuracy": 0.9693536847126163,
+      "minority": {
+        "Autres prêts": {
+          "n": 1063,
+          "accepted": 217,
+          "review": 846,
+          "coverage": 0.2041392285983067,
+          "review_rate": 0.7958607714016933,
+          "errors": 35,
+          "accuracy": 0.8387096774193549
+        },
+        "Transfert et monnaie virtuelle": {
+          "n": 350,
+          "accepted": 80,
+          "review": 270,
+          "coverage": 0.22857142857142856,
+          "review_rate": 0.7714285714285715,
+          "errors": 8,
+          "accuracy": 0.9
+        },
+        "Prêt étudiant": {
+          "n": 1089,
+          "accepted": 497,
+          "review": 592,
+          "coverage": 0.4563820018365473,
+          "review_rate": 0.5436179981634527,
+          "errors": 13,
+          "accuracy": 0.9738430583501007
+        }
+      }
+    }
+  ]
+}

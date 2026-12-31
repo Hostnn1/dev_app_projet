@@ -1,0 +1,6 @@
+{
+  "validation_f1_macro": 0.8211312975095705,
+  "validation_accuracy": 0.8486666666666667,
+  "rag_document_decisions": 0.825,
+  "valid_citations": 30
+}

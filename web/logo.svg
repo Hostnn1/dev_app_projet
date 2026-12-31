@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 44">
+<title>ReclaML</title>
+<path fill="#14b8a6" d="M13 29h19a7 7 0 0 0 7-7v-6a7 7 0 0 1 4 6v12a5 5 0 0 1-5 5h-1v4l-8-4h-9a7 7 0 0 1-7-7Z"/>
+<path fill="#5750f5" d="M1 11a9 9 0 0 1 9-9h17a9 9 0 0 1 9 9v8a9 9 0 0 1-9 9H15L3 35v-9a10 10 0 0 1-2-6Z"/>
+<path d="M10 12h17M10 19h10" stroke="white" stroke-width="3.4" stroke-linecap="round"/>
+</svg>

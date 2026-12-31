@@ -1,0 +1,16 @@
+{
+  "validation_accuracy": 0.8486666666666667,
+  "validation_f1_macro": 0.8211312975095705,
+  "sizes": [
+    84000,
+    18000,
+    18000
+  ],
+  "sha256_sample": "53a91a8ded755b6b121afb809f01a92e2987d68a7ea7cd26fa8be207dd7ba29b",
+  "accuracy_delta": 0.0,
+  "balanced_accuracy_delta": 0.0,
+  "precision_macro_delta": 0.0,
+  "recall_macro_delta": 0.0,
+  "f1_macro_delta": 0.0,
+  "f1_weighted_delta": 0.0
+}
