@@ -58,3 +58,31 @@ jobs:
             org.opencontainers.image.source=${{ github.server_url }}/${{ github.repository }}
             org.opencontainers.image.revision=${{ steps.meta.outputs.revision }}
             org.opencontainers.image.version=${{ steps.meta.outputs.version }}
+
+      - name: Verify published tags and architectures
+        env:
+          IMAGE: ${{ steps.meta.outputs.image }}
+        run: |
+          set -euo pipefail
+          for tag in "$RELEASE_TAG" latest; do
+            docker buildx imagetools inspect --raw "$IMAGE:$tag" | jq -e 'any(.manifests[]; .platform.os == "linux" and .platform.architecture == "amd64") and any(.manifests[]; .platform.os == "linux" and .platform.architecture == "arm64")'
+            docker pull "$IMAGE:$tag"
+          done
+          test "$(docker image inspect --format '{{.Id}}' "$IMAGE:$RELEASE_TAG")" = "$(docker image inspect --format '{{.Id}}' "$IMAGE:latest")"
+      - name: Verify deployment of the published image
+        env:
+          COMPOSE_PROJECT_NAME: reclaml-published
+          RECLAML_PORT: "18080"
+          RECLAML_IMAGE: ${{ steps.meta.outputs.image }}:${{ env.RELEASE_TAG }}
+        run: |
+          docker compose pull
+          docker compose up -d --wait --wait-timeout 120
+          python3 scripts/check_delivery.py
+          docker compose exec -T app python probe.py
+      - name: Clean up verification deployment
+        if: always()
+        env:
+          COMPOSE_PROJECT_NAME: reclaml-published
+          RECLAML_PORT: "18080"
+          RECLAML_IMAGE: ${{ steps.meta.outputs.image }}:${{ env.RELEASE_TAG }}
+        run: docker compose down -v
